@@ -1,4 +1,5 @@
 # Local RAG Information Retrieval System for Educational Institutions
+> **Root Initiative:** **A Project S.E.W.A. Initiative** (*Systematically Eliminating Worrisome Anomalies*)  
 
 An offline, privacy-preserving, and grounded Retrieval-Augmented Generation (RAG) system engineered for colleges and universities. The platform indexes institutional web pages, academic circulars, syllabus archives, and administrative PDFs to answer student and faculty queries accurately, running entirely on consumer-grade hardware (CPU-only, 8GB RAM) with zero recurring cloud API costs.
 
