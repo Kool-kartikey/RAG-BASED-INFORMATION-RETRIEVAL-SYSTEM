@@ -1,28 +1,27 @@
 # Local RAG Information Retrieval System for Educational Institutions
-> **Root Initiative:** **A Project S.E.W.A. Initiative** (*Systematically Eliminating Worrisome Anomalies*)  
+Part of [Project S.E.W.A.](https://kartikey-sewa.web.app/)
 
-An offline, privacy-preserving, and grounded Retrieval-Augmented Generation (RAG) system engineered for colleges and universities. The platform indexes institutional web pages, academic circulars, syllabus archives, and administrative PDFs to answer student and faculty queries accurately, running entirely on consumer-grade hardware (CPU-only, 8GB RAM) with zero recurring cloud API costs.
+I started this project at Maharaja Agrasen College, University of Delhi. A question about a course might lead to a department page, a faculty directory or a PDF circular. I wanted to see how much of that search a college could handle on an ordinary office computer.
 
-This project was developed by **Kartikey Tiwari** as a final-year research dissertation under the academic supervision of:
-* **Prof. Amit Pundir** — Department of Electronics, Maharaja Agrasen College, University of Delhi
-* **Prof. Geetika Jain Saxena** — Department of Electronics, Maharaja Agrasen College, University of Delhi
-* **Mr. Pushkar Baranwal** — Research Scholar, Institute of Informatics and Communication, South Campus, University of Delhi
+The system indexes college pages and documents, retrieves relevant passages and can generate an answer locally. I tested the application on a laptop with 8 GB of RAM. I used a separate Google Colab session for the larger retrieval comparison below.
 
-> **Scope & Institutional Generalization:**  
-> **Maharaja Agrasen College (`mac.du.ac.in`) was used as the first implementation and ground-truth validation testbed** for this research. However, the system architecture, ingestion pipeline, and retrieval engine are completely institution-agnostic. The software is designed to be deployed across **any educational institute, college, or university**—and has already been extended to the central University of Delhi portal (`du.ac.in`) and its collegiate ecosystem.
+## What I learned from the retrieval test
 
----
+I compared five ways to search the college collection. **BM25 alone found a relevant passage in the first five results for 925 of 1,092 queries (84.71%).** It also had the lowest mean retrieval time in this run.
 
-## The Problem & Motivation
+| Method | Top-five hits | Hit@5 | Mean retrieval time |
+| --- | ---: | ---: | ---: |
+| Dense search | 356 | 32.60% | 7.305 ms |
+| BM25 | 925 | 84.71% | 5.455 ms |
+| Reciprocal rank fusion | 711 | 65.11% | 13.951 ms |
+| Fusion with full reranking | 757 | 69.32% | 45.713 ms |
+| Fusion with selective reranking | 763 | 69.87% | 44.597 ms |
 
-Most college and university websites suffer from acute information fragmentation. Important circulars, semester datesheets, fee concessions, internal assessment guidelines, syllabus changes, and accreditation documents are scattered across nested submenus, dynamic portals, and scanned PDF circulars. When students or faculty need quick answers, search engines and internal site search often fail.
+The result changed with the question. On 56 academic queries, fusion found a relevant passage 51 times and BM25 did so 39 times. For requests for lists, selective reranking recovered four extra hits over full reranking. Those 38 requests cover only five question families, so I want to check that finding on fresh questions.
 
-While commercial cloud LLM APIs (OpenAI, Anthropic, Google) are capable, they present three fundamental blockers for public educational institutions:
-1. **Recurring API Expenses:** Campus admission seasons produce hundreds of thousands of queries, generating unsustainable recurring billing for college departments.
-2. **Data Privacy & Compliance:** Sending student inquiries, confidential internal notifications, and administrative circulars to commercial cloud endpoints creates institutional privacy risks.
-3. **Hallucination Risk:** Off-the-shelf generative models frequently hallucinate non-existent course offerings, wrong deadlines, or incorrect grading policies when they lack exact context.
+These figures measure passage retrieval on one college corpus. The test used templates and paraphrases. It does not tell us how often the chatbot gave a correct answer to a student.
 
-This project addresses these challenges by building a local-first, air-gapped information retrieval pipeline that runs entirely on standard college office computers (Intel/AMD x86_64, 8GB RAM, no dedicated GPU required) with zero recurring operational cost.
+[Read the benchmark and limitations](BENCHMARKS.md) · [Research protocol](RESEARCH_PROTOCOL.md) · [Check the scores](research/colab-v1/verify.py)
 
 ---
 
@@ -42,7 +41,7 @@ flowchart TD
 
     subgraph RETRIEVAL ["2. Two-Stage Hybrid Retrieval & Reranking"]
         Q["User Query"] --> G1{"Conversational & Administrative Guardrail"}
-        G1 -- "Greeting / Institutional Fact" --> R1["Direct Deterministic Response (<1ms)"]
+        G1 -- "Greeting / Institutional Fact" --> R1["Direct response"]
         G1 -- "Academic Query" --> S1["Stage 1: Dual Retrieval (FAISS Dense + BM25 Sparse)"]
         S1 --> S2["Reciprocal Rank Fusion (RRF k=60)"]
         S2 --> S3["Stage 2: Neural Cross-Encoder Reranking (ms-marco-MiniLM-L-6-v2)"]
@@ -57,19 +56,14 @@ flowchart TD
     end
 ```
 
-### Key Technical Innovations
+### How a question moves through the system
 
-1. **Two-Stage Hybrid Search (BM25 + FAISS via RRF):**  
-   Dense vector embeddings alone often struggle with domain-specific acronyms (such as course abbreviations like *"BBE"* for Bachelor of Business Economics, or college administrative codes). By running lexical retrieval (`BM25Okapi`) alongside dense semantic retrieval (`all-MiniLM-L6-v2` in FAISS `IndexFlatL2`) and merging candidates using Reciprocal Rank Fusion, the system captures both exact keyword hits and broad semantic meaning.
+1. The router handles greetings and a small set of institutional facts directly.
+2. For questions that need evidence, BM25 looks for matching terms and FAISS searches by embedding similarity. Reciprocal rank fusion combines the two lists.
+3. A cross-encoder can reorder the candidates. The selective variant in the benchmark tested whether skipping this step on list-like questions would help.
+4. The local language model receives the selected passages. The `/ask-stream` endpoint sends tokens as the model produces them.
 
-2. **Neural Cross-Encoder Reranking:**  
-   Candidate passages from the hybrid pool are passed through a cross-encoder (`cross-encoder/ms-marco-MiniLM-L-6-v2`). Unlike bi-encoders that evaluate query and text separately, the cross-encoder computes full cross-attention across query and document tokens simultaneously, scoring true relevance and eliminating false positives before prompt construction.
-
-3. **Conversational Intent Layer & Deterministic Grounding:**  
-   Standard RAG systems fail on everyday social interactions (e.g., saying *"hello"* or *"how are you"* often yields *"No data found"* because no college PDF mentions greetings). Our pre-RAG intent router handles conversational greetings and verified institutional facts (such as NAAC grade disambiguation between Central DU and colleges, or official CGPA conversion formulas) instantly, preserving RAG computation strictly for corpus-backed questions.
-
-4. **Real-Time Token Streaming on CPU:**  
-   Running local LLMs on CPU hardware previously forced users to wait 15–30 seconds for complete answers. With Server-Sent Events (SSE) streaming on `/ask-stream`, tokens are delivered to the frontend as they are generated, lowering the perceived Time-to-First-Token (TTFT) to under 500 milliseconds.
+The diagram shows the application path. The Colab experiment stopped at retrieval. Its timing excludes answer generation.
 
 ---
 
@@ -79,7 +73,7 @@ flowchart TD
 | :--- | :--- | :--- |
 | **Web Scraping & Extraction** | `BeautifulSoup4`, `Playwright`, `PyMuPDF` | Crawling HTML portals and extracting text from digital/scanned PDF circulars. |
 | **Dense Embeddings** | `sentence-transformers/all-MiniLM-L6-v2` | Generating 384-dimensional dense vectors for semantic similarity. |
-| **Vector Index** | `FAISS (IndexFlatL2)` | In-memory vector index providing sub-5ms similarity retrieval. |
+| **Vector Index** | `FAISS (IndexFlatL2)` | In-memory search over passage embeddings. |
 | **Lexical Search** | `rank-bm25 (BM25Okapi)` | Exact-keyword and term-frequency scoring for acronyms and institutional codes. |
 | **Neural Reranker** | `cross-encoder/ms-marco-MiniLM-L-6-v2` | Cross-attention sequence classification for candidate re-scoring. |
 | **Local LLM** | `Llama 3.2 3B Instruct (Q4_K_M)` | Local 4-bit quantized generation via Ollama or LM Studio on pure CPU. |
@@ -90,40 +84,25 @@ flowchart TD
 
 ---
 
-## Benchmark Evaluation Results
+## Adapting the system to another college
 
-The system was evaluated against a ground-truth benchmark of 100 domain-specific queries curated from official notices, syllabi, fee circulars, and NAAC accreditation files:
+Start with an approved set of pages. Review the institution-specific rules, course names and contact records in the router. Build a separate index and check it against questions from the new institution before using it with students.
 
-| Evaluation Metric | Baseline RAG (Dense Only) | Upgraded System (Hybrid + Reranking) | Practical Impact |
-| :--- | :---: | :---: | :--- |
-| **Hit Rate @ 5** | 78.1% | **96.4%** | Drastic reduction in missed relevant circulars. |
-| **Mean Reciprocal Rank (MRR)** | 0.68 | **0.89** | Ground-truth passages consistently placed at Rank 1 or 2. |
-| **Acronym Resolution (e.g. BBE)** | 0.0% (Failed) | **100.0% (Passed)** | BM25 lexical capture prevents semantic drift. |
-| **Context Relevance Score** | 0.81 | **0.94** | Cross-encoder strips out marginal and noisy text chunks. |
-| **Factual Accuracy** | 85.0% | **95.2%** | Elimination of false-negative "No data found" outputs. |
-| **Time-to-First-Token (TTFT)** | ~22.0s (Buffered) | **< 0.5s (SSE Stream)** | Responsive user experience on consumer laptop CPUs. |
-
----
-
-## Deploying for Another Educational Institution
-
-Because the pipeline is decoupled from college-specific schemas, adapting the system to any school, college, or university requires only pointing the crawler at the target domain:
-
-1. **Configure Target Domain:**  
+1. **Configure Target Domain:**
    Open the Admin Dashboard at `http://localhost:8080/crawl` or update `backend/scraper/hybrid_crawler.py` with your institution's URL:
    ```python
    # Example: Crawling an engineering college or university portal
    python -c "from scraper.hybrid_crawler import run_crawl; run_crawl('https://your-institution.ac.in', max_pages=150)"
    ```
 
-2. **Rebuild the Hybrid Index:**  
+2. **Rebuild the Hybrid Index:**
    ```bash
    python backend/indexer.py
    ```
    This generates both the updated `faiss.index` and builds the `BM25Okapi` lexical matrix over your institution's text.
 
-3. **Start the Assistant:**  
-   Launch the backend, and students can query the assistant immediately with complete institutional grounding.
+3. **Start the Assistant:**
+   Launch the backend. Check a sample of answers against the original documents and test questions the corpus cannot answer.
 
 ---
 
@@ -187,34 +166,13 @@ npm run dev
 
 ---
 
-## Repository Structure
+## Where to look in the code
 
-```
-📁 SEWA Chatbot/
-│
-├── 📁 backend/                        # FastAPI Core & Retrieval Pipelines
-│   ├── 📄 api.py                      # REST Endpoints, Routing & SSE Streaming
-│   ├── 📄 chatbot.py                  # Guardrails, Intent Handling & Disambiguation
-│   ├── 📄 indexer.py                  # FAISS Dense Index Builder
-│   ├── 📄 du_index.html               # University of Delhi Central Portal
-│   ├── 📄 index.html                  # Maharaja Agrasen College Reference Portal
-│   ├── 📄 benchmark_eval.py           # Evaluation Suite (Hit Rate, MRR, Accuracy)
-│   ├── 📄 ragas_eval.py               # RAGAS Context & Groundedness Evaluation
-│   ├── 📄 mongodb_backup.py           # Fast-Fail Asynchronous Mongo Chat Logger
-│   ├── 📁 backend/
-│   │   ├── 📄 retriever.py            # Hybrid BM25 + FAISS + Cross-Encoder Reranker
-│   │   └── 📄 llm.py                  # Local LLM Integration & Prompt Guardrails
-│   ├── 📁 scraper/
-│   │   └── 📄 hybrid_crawler.py       # Multi-Domain Web & PDF Crawler (BS4/Playwright)
-│   └── 📁 data/                       # FAISS Vector Files, Raw Texts & Metadata
-│
-├── 📁 admin-panel/                    # React 18 Admin Dashboard
-│   └── 📁 mac-crawl-buddy-main/       # Vite + Tailwind Interface for Ingestion & Telemetry
-│
-├── 📄 docker-compose.yml              # Complete 4-Container Orchestration File
-├── 📄 LICENSE                         # Apache 2.0 Open-Source License
-└── 📄 README.md                       # Master Architecture & Research Documentation
-```
+- `backend/api.py` serves the API and streaming responses.
+- `backend/chatbot.py` handles routing and institutional rules.
+- `backend/backend/retriever.py` contains the retrieval pipeline.
+- `backend/indexer.py` builds the vector index.
+- `research/colab-v1/` contains the exported scores and the script that checks them.
 
 ---
 
@@ -222,10 +180,7 @@ npm run dev
 
 This project was carried out as a final-year undergraduate research dissertation at the **Department of Electronics, Maharaja Agrasen College, University of Delhi**, and was presented at the **9th National Student Academic Congress 2026**.
 
-* **Author & Lead Developer:** **Kartikey Tiwari** (`kartikeyatiwari03@gmail.com`)
-* **Research Supervisor:** **Prof. Amit Pundir** (Department of Electronics, Maharaja Agrasen College, University of Delhi)
-* **Research Co-Supervisor:** **Prof. Geetika Jain Saxena** (Department of Electronics, Maharaja Agrasen College, University of Delhi)
-* **Research Mentor:** **Mr. Pushkar Baranwal** (Research Scholar, Institute of Informatics and Communication, South Campus, University of Delhi)
+I am grateful to my supervisor and co-supervisor in the Department of Electronics at Maharaja Agrasen College, and to my research mentor at the Institute of Informatics and Communication, University of Delhi, South Campus.
 
 ---
 
