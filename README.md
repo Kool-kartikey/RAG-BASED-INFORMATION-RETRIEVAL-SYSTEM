@@ -1,4 +1,4 @@
-# Local RAG Information Retrieval System for Educational Institutions
+# SEWA Chatbot — Local RAG Information Retrieval System for Educational Institutions
 Part of [Project S.E.W.A.](https://kartikey-sewa.web.app/)
 
 I started this project at Maharaja Agrasen College, University of Delhi. A question about a course might lead to a department page, a faculty directory or a PDF circular. I wanted to see how much of that search a college could handle on an ordinary office computer.
