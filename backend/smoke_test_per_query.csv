@@ -1,0 +1,21 @@
+mode,qid,category,query,num_relevant,retrieved_ids,top_score,latency_ms,hit_1,hit_3,hit_5,mrr_5,precision_5,recall_5,ndcg_5
+A_dense_baseline,F01,factual,What is the address of Maharaja Agrasen College?,44,1447;477;9;472;1214,1.0845,24.63,1,1,1,1.0,0.2,0.0227,0.3392
+A_dense_baseline,F02,factual,What is the official website of MAC?,64,134;1245;803;570;367,0.813,22.65,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F03,factual,Which university is MAC affiliated to?,159,547;430;67;63;41,0.9316,19.33,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F06,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;92;91;855,1.3071,20.94,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F07,factual,Where is Maharaja Agrasen College located?,66,520;548;1447;468;39,1.2693,16.37,1,1,1,1.0,0.4,0.0303,0.5087
+B_bm25_only,F01,factual,What is the address of Maharaja Agrasen College?,44,222;216;55;1044;761,1.519,11.72,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F02,factual,What is the official website of MAC?,64,1464;1039;792;1430;1016,1.2871,9.07,0,0,1,0.25,0.4,0.0312,0.2773
+B_bm25_only,F03,factual,Which university is MAC affiliated to?,159,650;657;1026;1033;92,1.3643,8.24,0,0,1,0.25,0.2,0.0063,0.1461
+B_bm25_only,F06,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;1379;12;1213,1.299,10.19,0,1,1,0.3333,0.4,0.25,0.3008
+B_bm25_only,F07,factual,Where is Maharaja Agrasen College located?,66,244;1029;11;690;543,1.0783,7.95,0,0,1,0.25,0.2,0.0152,0.1461
+C_hybrid_rrf,F01,factual,What is the address of Maharaja Agrasen College?,44,222;216;55;59;649,0.9583,25.69,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F02,factual,What is the official website of MAC?,64,1245;1464;1039;792;1430,0.7251,23.41,0,0,1,0.2,0.2,0.0156,0.1312
+C_hybrid_rrf,F03,factual,Which university is MAC affiliated to?,159,650;657;547;1026;1211,0.7948,21.61,0,0,1,0.2,0.2,0.0063,0.1312
+C_hybrid_rrf,F06,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;855;244;854,1.0993,28.51,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F07,factual,Where is Maharaja Agrasen College located?,66,1447;543;690;1036;1350,0.6818,23.39,1,1,1,1.0,0.6,0.0455,0.6399
+D_hybrid_rerank,F01,factual,What is the address of Maharaja Agrasen College?,44,1257;790;649;652;939,2.5436,870.39,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F02,factual,What is the official website of MAC?,64,1343;1456;682;770;690,0.5744,469.34,1,1,1,1.0,0.8,0.0625,0.8688
+D_hybrid_rerank,F03,factual,Which university is MAC affiliated to?,159,1024;803;1211;630;1026,2.2426,324.41,0,1,1,0.5,0.4,0.0126,0.3836
+D_hybrid_rerank,F06,factual,What is the NAAC grade of Maharaja Agrasen College?,8,544;244;541;12;11,3.3283,360.27,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F07,factual,Where is Maharaja Agrasen College located?,66,1447;865;802;1350;11,4.3134,397.85,1,1,1,1.0,0.8,0.0606,0.8688

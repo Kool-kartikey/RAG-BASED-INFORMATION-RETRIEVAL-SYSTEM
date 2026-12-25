@@ -1,5 +1,5 @@
 # SEWA Chatbot — Local RAG Information Retrieval System for Educational Institutions
-Part of [Project S.E.W.A.](https://kartikey-sewa.web.app/)
+Part of [Project S.E.W.A.](https://kartikey-sewa.web.app/) · [Portfolio](https://kartikey-sewa.web.app/sewa) · [RAG Demo](https://kartikey-sewa.web.app/demos?lab=rag)
 
 I started this project at Maharaja Agrasen College, University of Delhi. A question about a course might lead to a department page, a faculty directory or a PDF circular. I wanted to see how much of that search a college could handle on an ordinary office computer.
 
@@ -22,6 +22,16 @@ The result changed with the question. On 56 academic queries, fusion found a rel
 These figures measure passage retrieval on one college corpus. The test used templates and paraphrases. It does not tell us how often the chatbot gave a correct answer to a student.
 
 [Read the benchmark and limitations](BENCHMARKS.md) · [Research protocol](RESEARCH_PROTOCOL.md) · [Check the scores](research/colab-v1/verify.py)
+
+### Local laptop evaluation (CPU-only, 8 GB RAM)
+
+Separate from the Colab T4 retrieval-only comparison above, I ran controlled CPU retrieval ablations (`12th Gen Intel Core i5-1235U`, `8 GB RAM`, Windows 11) and a live end-to-end generation test via LM Studio (`llama-3.2-3b-instruct` `Q4_K_M`, SSE streaming). Full category breakdowns, failure cases, and charts are in [BENCHMARKS.md](BENCHMARKS.md).
+
+| Benchmark (Windows CPU, 8 GB RAM) | Key Result | P50 Latency / Peak RSS |
+| :--- | :--- | :--- |
+| **100-query retrieval** (`n = 60` verified) | **BM25** Hit@5 `0.6833`; **Hybrid+CE** MRR@5 `0.4744` / nDCG@5 `0.3758` | `5.94 ms` (BM25) / `389.4 ms` (CE) · `870.2 MB` |
+| **500-query retrieval** (`n = 181` verified) | **Hybrid+CE** Hit@5 `0.7680` / MRR@5 `0.6199` / nDCG@5 `0.4969` | `5.10 ms` (BM25) / `431.7 ms` (CE) · `862.6 MB` |
+| **End-to-end generation** (`n = 100`, LM Studio) | `94.0%` overall · `100%` refusal · `93.3%` abstention · `0.9805` RAG groundedness | `0.49 ms` overall (`11.46 s` RAG TTFT) · `542.1 MB` |
 
 ---
 
@@ -169,10 +179,14 @@ npm run dev
 ## Where to look in the code
 
 - `backend/api.py` serves the API and streaming responses.
-- `backend/chatbot.py` handles routing and institutional rules.
+- `backend/chatbot.py` handles routing, institutional rules, and single-init retriever aliasing.
 - `backend/backend/retriever.py` contains the retrieval pipeline.
 - `backend/indexer.py` builds the vector index.
-- `research/colab-v1/` contains the exported scores and the script that checks them.
+- `backend/run_controlled_benchmark.py` and `backend/run_generation_benchmark.py` run the local CPU retrieval and LM Studio E2E evaluations.
+- `backend/tests/test_integrity.py` verifies FAISS/metadata synchronization, single initialization, and guardrails.
+- `research/colab-v1/` contains the anonymized Colab T4 scores and `verify.py` checker.
+- `docs/benchmarks/` contains the generated ablation, latency, category, and E2E charts.
+- [ANNOTATION_GUIDELINES.md](ANNOTATION_GUIDELINES.md), [DATASET_CARD.md](DATASET_CARD.md), and [REPRODUCIBILITY.md](REPRODUCIBILITY.md) document the dataset, annotation rubric, and reproducibility setup.
 
 ---
 

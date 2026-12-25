@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-18T01:13:38",
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "corpus_chunks": 1728,
+    "index_audit_note": "DISCREPANCY_DETECTED: disk faiss.index=1470 vs meta.json=1728; aligned in-memory for controlled A/B/C/D",
+    "dataset_sha256": "7c96608fc123b7a2",
+    "qrels_sha256": "39937f77f321efbc",
+    "meta_sha256": "98e5dc8f75371367",
+    "faiss_sha256": "c85603173c0d8f28",
+    "excluded_no_corpus_evidence": 16,
+    "peak_rss_mb": 862.61,
+    "llm_generation_status": "BLOCKED_OFFLINE (No local LM Studio / Ollama running on 1234/11434)"
+  },
+  "summary": {
+    "A_dense_baseline": {
+      "queries": 181,
+      "hit_at_1": 0.453,
+      "hit_at_3": 0.5414,
+      "hit_at_5": 0.6409,
+      "mrr_at_5": 0.5138,
+      "precision_at_5": 0.4365,
+      "recall_at_5": 0.0303,
+      "ndcg_at_5": 0.4401,
+      "latency_p50_ms": 15.56,
+      "latency_p90_ms": 18.56,
+      "latency_p99_ms": 22.67,
+      "latency_mean_ms": 15.65,
+      "throughput_qps": 63.89
+    },
+    "B_bm25_only": {
+      "queries": 181,
+      "hit_at_1": 0.4696,
+      "hit_at_3": 0.6354,
+      "hit_at_5": 0.7624,
+      "mrr_at_5": 0.5656,
+      "precision_at_5": 0.4729,
+      "recall_at_5": 0.0379,
+      "ndcg_at_5": 0.4727,
+      "latency_p50_ms": 5.1,
+      "latency_p90_ms": 6.9,
+      "latency_p99_ms": 8.19,
+      "latency_mean_ms": 5.13,
+      "throughput_qps": 194.94
+    },
+    "C_hybrid_rrf": {
+      "queries": 181,
+      "hit_at_1": 0.4641,
+      "hit_at_3": 0.5801,
+      "hit_at_5": 0.6685,
+      "mrr_at_5": 0.5341,
+      "precision_at_5": 0.4597,
+      "recall_at_5": 0.0334,
+      "ndcg_at_5": 0.4609,
+      "latency_p50_ms": 20.48,
+      "latency_p90_ms": 24.43,
+      "latency_p99_ms": 41.88,
+      "latency_mean_ms": 21.33,
+      "throughput_qps": 46.88
+    },
+    "D_hybrid_rerank": {
+      "queries": 181,
+      "hit_at_1": 0.5414,
+      "hit_at_3": 0.6906,
+      "hit_at_5": 0.768,
+      "mrr_at_5": 0.6199,
+      "precision_at_5": 0.4829,
+      "recall_at_5": 0.0383,
+      "ndcg_at_5": 0.4969,
+      "latency_p50_ms": 431.65,
+      "latency_p90_ms": 688.74,
+      "latency_p99_ms": 1001.83,
+      "latency_mean_ms": 487.65,
+      "throughput_qps": 2.05
+    }
+  },
+  "guardrails": {
+    "off_topic_total": 80,
+    "off_topic_rejected": 36,
+    "off_topic_accuracy": 0.45,
+    "not_offered_total": 58,
+    "not_offered_abstained": 11,
+    "not_offered_accuracy": 0.1897,
+    "answerable_total": 197,
+    "static_layer_handled": 88,
+    "catalog_layer_handled": 37
+  }
+}

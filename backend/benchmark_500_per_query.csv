@@ -1,0 +1,725 @@
+mode,qid,category,query,num_relevant,retrieved_ids,top_score,latency_ms,hit_1,hit_3,hit_5,mrr_5,precision_5,recall_5,ndcg_5
+A_dense_baseline,F001,factual,What is the address of Maharaja Agrasen College?,66,1447;477;9;472;1214,1.0845,21.19,1,1,1,1.0,0.2,0.0152,0.3392
+A_dense_baseline,F002,factual,What is the official website of MAC?,64,134;1245;803;570;367,0.813,12.56,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F003,factual,Which university is MAC affiliated to?,522,547;430;67;63;41,0.9316,12.68,0,0,1,0.25,0.2,0.0019,0.1461
+A_dense_baseline,F006,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;92;91;855,1.3071,11.63,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F007,factual,Where is Maharaja Agrasen College located?,66,520;548;1447;468;39,1.2693,11.33,1,1,1,1.0,0.4,0.0303,0.5087
+A_dense_baseline,F008,factual,What does MAC stand for?,645,658;547;430;431;63,1.0014,12.68,0,0,1,0.2,0.2,0.0016,0.1312
+A_dense_baseline,F009,factual,What is the full name of MAC college?,645,39;9;468;1211;183,1.5186,16.0,1,1,1,1.0,1.0,0.0078,1.0
+A_dense_baseline,F010,factual,What is the pin code of Maharaja Agrasen College?,66,543;541;92;91;468,1.055,13.68,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F014,factual,What is the accreditation status of MAC?,8,9;8;92;91;468,1.3016,14.37,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F015,factual,Is MAC affiliated to Delhi University?,1383,68;11;12;38;43,0.6952,15.28,1,1,1,1.0,1.0,0.0036,1.0
+A_dense_baseline,F016,factual,What is the location of MAC college?,66,1245;134;387;570;803,0.9015,18.56,1,1,1,1.0,0.4,0.0303,0.4704
+A_dense_baseline,F017,factual,Tell me the address of MAC,66,570;1245;387;134;842,0.8176,18.51,0,1,1,0.5,0.4,0.0303,0.3452
+A_dense_baseline,F018,factual,What is MAC college website?,64,1245;570;803;134;131,0.9092,15.81,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F020,factual,What university does MAC belong to?,522,547;430;67;63;1190,0.928,13.48,0,0,1,0.25,0.4,0.0038,0.2773
+A_dense_baseline,F021,factual,What is Maharaja Agrasen College known for?,8,39;652;37;9;468,1.6343,17.01,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F025,factual,Where exactly is Maharaja Agrasen College situated?,66,652;548;544;468;520,1.2249,15.11,0,0,1,0.2,0.2,0.0152,0.1312
+A_dense_baseline,F027,factual,What is MAC full form in college?,645,8;9;92;91;1211,1.2659,17.42,1,1,1,1.0,1.0,0.0078,1.0
+A_dense_baseline,F029,factual,What is the grade of MAC in NAAC?,8,573;574;1107;731;635,0.8942,19.57,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F030,factual,Is Maharaja Agrasen College part of Delhi University?,1443,541;92;12;37;1447,1.1358,17.32,1,1,1,1.0,1.0,0.0035,1.0
+A_dense_baseline,F032,factual,Give me the website of MAC,64,1245;570;134;803;48,0.823,20.01,0,0,1,0.2,0.2,0.0156,0.1312
+A_dense_baseline,F033,factual,What is the postal address of MAC?,66,134;570;1245;387;842,0.8099,20.45,0,1,1,0.3333,0.4,0.0303,0.3008
+A_dense_baseline,F034,factual,Tell me about Maharaja Agrasen College,66,544;468;12;39;477,1.1794,19.21,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F035,factual,What is the official website of Maharaja Agrasen College Delhi?,64,1447;879;841;1245;1350,1.1365,20.92,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F036,factual,What is MAC accreditation?,8,544;9;468;92;91,1.3628,21.94,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F037,factual,What stream does MAC offer?,73,274;220;216;336;340,1.1122,22.51,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F038,factual,Is MAC college in Delhi?,66,12;11;1192;1190;1211,0.7026,18.75,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F039,factual,What is the affiliation of MAC?,522,468;1211;183;1024;1247,1.2391,18.81,0,1,1,0.5,0.4,0.0038,0.3601
+A_dense_baseline,F040,factual,How many streams does MAC offer?,73,274;514;220;216;336,1.1113,23.29,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F041,factual,What is MAC DU?,13,9;468;1211;183;1024,1.2907,19.18,0,0,1,0.2,0.2,0.0769,0.1312
+A_dense_baseline,F043,factual,Where is MAC college Delhi?,66,1245;803;841;1447;131,0.972,20.19,1,1,1,1.0,0.8,0.0606,0.8688
+A_dense_baseline,F046,factual,Is MAC NAAC accredited?,8,544;1211;1024;1061;803,1.3778,18.68,0,1,1,0.3333,0.2,0.125,0.1696
+A_dense_baseline,F047,factual,What is the DU college MAC?,1298,337;336;63;430;67,0.762,13.48,1,1,1,1.0,1.0,0.0039,1.0
+A_dense_baseline,F048,factual,Where to find information about MAC college?,64,91;92;398;1061;1062,0.9508,14.52,0,1,1,0.3333,0.2,0.0156,0.1696
+A_dense_baseline,F049,factual,What is the address of MAC Delhi?,66,1245;682;803;944;770,0.8866,16.74,1,1,1,1.0,1.0,0.0758,1.0
+A_dense_baseline,F052,factual,Which area is Maharaja Agrasen College in?,66,548;544;468;39;520,1.1801,15.08,0,0,1,0.2,0.2,0.0152,0.1312
+A_dense_baseline,F053,factual,What is the accreditation of MAC college?,8,9;468;92;91;520,1.2874,16.48,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F054,factual,What does Maharaja Agrasen College offer?,73,652;544;541;468;9,1.2756,16.98,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F055,factual,Which university is MAC a part of?,522,547;430;67;63;1190,0.9303,15.02,0,0,1,0.25,0.4,0.0038,0.2773
+A_dense_baseline,F057,factual,Is MAC affiliated to DU?,1372,337;430;431;65;63,0.6994,17.94,1,1,1,1.0,1.0,0.0036,1.0
+A_dense_baseline,F058,factual,What is MAC college address Delhi?,66,1245;803;841;1447;850,0.9721,15.56,1,1,1,1.0,1.0,0.0758,1.0
+A_dense_baseline,F059,factual,What is the website link of MAC college?,64,1245;570;803;134;131,0.9188,16.6,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F060,factual,Which district is MAC college in?,328,547;430;65;184;398,0.9443,16.22,0,0,1,0.25,0.2,0.003,0.1461
+A_dense_baseline,F061,factual,How many departments are there in MAC?,59,514;274;513;114;205,1.1405,16.83,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,F075,factual,Does MAC have a website?,64,274;1245;134;570;803,0.8274,17.75,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L001,listing,List all departments in Maharaja Agrasen College,59,237;538;70;537;595,0.9865,17.56,1,1,1,1.0,1.0,0.0847,1.0
+A_dense_baseline,L002,listing,What are all the courses offered at MAC?,59,114;274;220;338;333,1.147,17.06,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L003,listing,List all undergraduate courses in MAC,59,573;574;114;333;338,1.408,17.32,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L004,listing,What are the science courses at MAC?,28,274;245;338;333;955,1.1495,16.54,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L005,listing,List all arts courses at Maharaja Agrasen College,59,652;70;538;237;595,1.1883,16.13,0,1,1,0.5,0.8,0.0678,0.6608
+A_dense_baseline,L006,listing,What commerce courses does MAC offer?,990,241;240;114;115;11,2.1467,16.4,1,1,1,1.0,1.0,0.0051,1.0
+A_dense_baseline,L007,listing,List all the departments of MAC college,59,114;514;274;513;227,1.1525,13.0,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L008,listing,What programmes are available at MAC?,59,274;514;513;220;216,1.1324,14.9,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L009,listing,List all faculty of department of electronics,66,345;318;244;242;1445,1.7632,17.65,0,1,1,0.5,0.4,0.0303,0.3452
+A_dense_baseline,L010,listing,What are the B.Sc courses at MAC?,28,241;955;547;1445;322,1.1612,16.63,0,0,1,0.25,0.2,0.0357,0.1461
+A_dense_baseline,L011,listing,List all B.A. courses at MAC,59,573;574;114;241;274,1.4107,15.18,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L012,listing,What departments does MAC have?,59,274;514;513;220;216,1.1254,12.29,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L013,listing,List all courses available in science stream at MAC,28,274;338;333;955;67,1.1547,15.59,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L015,listing,What are the programmes offered by MAC?,59,274;220;216;336;340,1.1322,15.14,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L017,listing,What courses are offered in arts stream?,59,343;541;114;514;205,1.5562,14.94,1,1,1,1.0,0.2,0.0169,0.3392
+A_dense_baseline,L019,listing,What are the undergraduate programmes at MAC?,59,220;336;337;955;547,1.0424,15.65,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L021,listing,What science departments does MAC have?,183,345;274;220;336;340,1.2809,15.75,1,1,1,1.0,0.4,0.0109,0.5531
+A_dense_baseline,L023,listing,What are the arts departments at MAC?,59,274;514;220;336;216,1.1265,15.07,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L025,listing,What are all BA honours courses at MAC?,59,573;574;333;955;67,1.4097,12.92,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L027,listing,Which courses are available at MAC in commerce?,990,241;240;114;115;573,1.6636,12.44,1,1,1,1.0,0.8,0.004,0.8688
+A_dense_baseline,L029,listing,What BSc courses does MAC offer?,28,573;574;338;955;67,1.4052,12.96,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L030,listing,What are the departments in MAC college Delhi?,59,114;1445;955;68;12,1.1784,14.0,0,1,1,0.5,0.4,0.0339,0.3452
+A_dense_baseline,L031,listing,List all courses in Maharaja Agrasen College,59,652;70;237;538;595,1.2521,13.1,0,1,1,0.5,0.8,0.0678,0.6608
+A_dense_baseline,L032,listing,What are the available programmes at MAC?,59,274;514;513;220;216,1.1359,15.55,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L033,listing,List all the courses offered by MAC college,59,573;574;338;955;67,1.4027,16.71,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L034,listing,What all departments are there in MAC?,59,514;274;114;513;227,1.1453,15.92,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L035,listing,List the science departments at Maharaja Agrasen College,183,39;37;528;538;70,1.1358,15.42,1,1,1,1.0,0.6,0.0164,0.7227
+A_dense_baseline,L036,listing,Which are the arts courses in MAC?,59,114;510;509;220;336,1.1481,15.41,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L037,listing,What are all the subjects at MAC college?,59,547;510;509;338;333,0.9577,14.31,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L038,listing,List all programmes in MAC Delhi,59,343;114;547;955;68,1.5583,13.89,1,1,1,1.0,0.2,0.0169,0.3392
+A_dense_baseline,L039,listing,What courses are available at MAC college for science students?,28,245;244;338;955;67,0.9962,13.34,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L040,listing,List all departments in MAC DU,59,343;514;513;114;113,1.5283,11.99,1,1,1,1.0,0.2,0.0169,0.3392
+A_dense_baseline,L041,listing,What are the courses for arts students at MAC?,59,509;510;220;336;338,1.0999,17.65,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L042,listing,List the commerce departments at MAC,59,115;114;241;240;11,1.6304,16.24,0,0,1,0.2,0.2,0.0169,0.1312
+A_dense_baseline,L043,listing,What are all offered subjects at Maharaja Agrasen College?,59,541;652;37;39;12,1.4133,16.37,0,0,1,0.2,0.2,0.0169,0.1312
+A_dense_baseline,L044,listing,Give me a list of all courses at MAC,59,573;574;114;274;338,1.4017,16.08,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L045,listing,Which departments are available in MAC college?,59,114;514;274;513;220,1.1538,12.21,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L046,listing,What are the B.Com courses at MAC?,990,241;240;114;659;657,1.1775,12.23,1,1,1,1.0,0.8,0.004,0.8688
+A_dense_baseline,L047,listing,List all the disciplines available at MAC,59,344;274;220;336;955,1.5468,11.95,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L048,listing,What are the courses for commerce students at MAC?,990,241;240;114;115;11,1.6748,16.25,1,1,1,1.0,1.0,0.0051,1.0
+A_dense_baseline,L049,listing,List all UG courses in MAC,59,573;574;114;333;337,1.3999,16.16,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L050,listing,What streams are available at Maharaja Agrasen College?,73,541;538;237;595;70,1.3687,15.3,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L052,listing,What are all the honours courses at MAC?,59,338;333;955;67;430,1.0109,15.35,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L053,listing,List all courses in science stream at MAC college,28,274;338;333;955;67,1.1549,14.97,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L054,listing,What humanities courses does MAC offer?,178,510;509;336;338;955,1.1061,14.38,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L055,listing,List all departments in science at MAC,183,344;345;274;114;514,1.5397,16.1,1,1,1,1.0,0.6,0.0164,0.7227
+A_dense_baseline,L056,listing,What all courses can I study at MAC?,59,573;241;338;333;657,1.3835,32.4,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L057,listing,What are the departments in arts at MAC?,59,514;114;274;220;216,1.1368,20.13,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L058,listing,List all the available courses in MAC college Delhi,59,955;63;12;67;1211,1.0033,18.0,0,1,1,0.3333,0.2,0.0169,0.1696
+A_dense_baseline,L059,listing,What are the subjects offered in MAC?,59,274;220;216;340;333,1.1614,17.77,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L060,listing,List all departments and courses in MAC,59,573;574;114;514;274,1.3934,18.1,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L061,listing,Which BSc honours courses are in MAC?,61,575;955;67;63;11,1.1672,17.22,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L062,listing,What are the courses under arts stream at MAC?,59,510;509;220;336;337,1.1078,18.75,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L063,listing,List all BA programmes at MAC college,59,573;574;114;955;67,1.4091,18.41,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L064,listing,What courses are available under science at MAC?,28,274;245;338;333;244,1.1433,14.6,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L065,listing,List all the teaching departments in MAC,59,344;345;514;274;114,1.5445,14.45,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L066,listing,What is the list of courses at Maharaja Agrasen College?,59,652;37;39;70;237,1.255,20.78,0,0,1,0.25,0.4,0.0339,0.2773
+A_dense_baseline,L067,listing,List BSc courses in MAC,28,573;574;114;955;1445,1.4298,13.91,0,0,1,0.2,0.2,0.0357,0.1312
+A_dense_baseline,L068,listing,What are all the academic programmes in MAC?,59,274;220;336;333;955,1.1437,16.1,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L069,listing,List all honours programmes at MAC,59,955;67;430;63;134,0.9611,13.23,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L070,listing,Which departments does Maharaja Agrasen College have for arts students?,59,39;538;237;70;595,1.1124,15.67,0,1,1,0.5,0.8,0.0678,0.6608
+A_dense_baseline,L071,listing,What are all the departments in MAC for science?,183,345;274;220;216;340,1.2916,14.05,1,1,1,1.0,0.4,0.0109,0.5531
+A_dense_baseline,L072,listing,List all BCom courses at MAC,990,573;574;241;114;274,1.4261,14.3,0,1,1,0.3333,0.6,0.003,0.4469
+A_dense_baseline,L073,listing,What are the science subjects at MAC?,183,345;274;220;340;955,1.3035,13.7,1,1,1,1.0,0.6,0.0164,0.6844
+A_dense_baseline,L074,listing,List all available undergraduate programmes at Maharaja Agrasen College,59,70;237;508;538;595,0.9806,15.55,1,1,1,1.0,1.0,0.0847,1.0
+A_dense_baseline,L075,listing,What courses does MAC offer for arts students?,59,509;510;336;338;659,1.0943,18.17,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L077,listing,What BA honours courses are available at MAC?,59,241;955;67;63;430,1.1488,17.81,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L078,listing,List all the subjects offered at MAC college,59,344;573;574;955;67,1.5634,16.65,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L079,listing,What are the streams in MAC?,73,658;656;547;431;430,0.9802,17.72,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,L080,listing,List all courses in commerce at MAC college,990,241;114;240;115;573,1.6645,17.49,1,1,1,1.0,0.8,0.004,0.8688
+A_dense_baseline,E002,entity,Who is Dr. Amit Pundir?,117,318;115;500;499;98,1.7712,15.77,1,1,1,1.0,1.0,0.0427,1.0
+A_dense_baseline,E003,entity,Who is Dr. Geetika Jain Saxena?,115,205;204;318;114;45,1.8041,18.21,1,1,1,1.0,1.0,0.0435,1.0
+A_dense_baseline,E008,entity,Who is Dr. Amit Pundir at MAC?,117,318;500;499;205;204,1.7456,13.47,1,1,1,1.0,1.0,0.0427,1.0
+A_dense_baseline,E010,entity,What is B.Sc.(H) Electronics?,44,318;244;242;1445;573,1.6396,14.08,0,1,1,0.5,0.6,0.0682,0.5296
+A_dense_baseline,E011,entity,What is B.Com.(H)?,142,11;12;1211;1447;566,1.5941,13.05,1,1,1,1.0,0.6,0.0211,0.7227
+A_dense_baseline,E012,entity,What is BBE course?,59,9;8;12;37;652,1.8237,12.47,1,1,1,1.0,0.6,0.0508,0.7227
+A_dense_baseline,E014,entity,What is B.Sc.(Physical Science)?,28,1445;529;322;327;1167,1.022,14.54,1,1,1,1.0,0.4,0.0714,0.5531
+A_dense_baseline,E015,entity,What is B.Sc.(G) Mathematics?,60,323;321;37;12;528,1.6092,12.85,1,1,1,1.0,0.4,0.0333,0.5531
+A_dense_baseline,E017,entity,What is B.A.(H) Journalism?,6,510;145;509;426;428,1.5933,14.06,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,E018,entity,What is B.A.(H) English?,9,513;514;336;337;1445,1.6312,17.48,0,1,1,0.3333,0.2,0.1111,0.1696
+A_dense_baseline,E019,entity,What is B.A.(H) Hindi?,8,343;678;679;1445;1161,2.0381,17.87,1,1,1,1.0,0.2,0.125,0.3392
+A_dense_baseline,E020,entity,What is B.A.(H) Political Science?,87,1445;1177;1178;142;553,1.4514,14.47,1,1,1,1.0,1.0,0.0575,1.0
+A_dense_baseline,E025,entity,What is B.A.(H) Business Economics?,59,217;215;11;12;343,1.7353,16.97,1,1,1,1.0,1.0,0.0847,1.0
+A_dense_baseline,E026,entity,Who is Prof. Maneesha at MAC?,20,318;177;516;274;115,1.7387,15.63,1,1,1,1.0,0.2,0.05,0.3392
+A_dense_baseline,E028,entity,Who is Mr. Paramjeet Singh at MAC?,130,1247;1211;183;630;302,0.5139,17.07,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,E037,entity,What is Physical Science course?,28,344;274;245;338;333,1.5443,13.09,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,E038,entity,Who is Dr. Natasha at MAC?,107,514;513;206;205;274,1.3103,13.99,1,1,1,1.0,0.6,0.028,0.6992
+A_dense_baseline,E041,entity,Who is Prof. Praveen Kant Pandey?,41,318;679;678;119;262,1.7761,16.0,1,1,1,1.0,1.0,0.122,1.0
+A_dense_baseline,E044,entity,Who is Dr. Chhavi Bhatnagar?,214,318;539;540;204;205,1.8152,15.71,1,1,1,1.0,1.0,0.0234,1.0
+A_dense_baseline,E057,entity,What is mac.du.ac.in?,64,1211;1024;183;1061;803,1.0269,15.67,0,0,0,0.0,0.0,0.0,0.0
+A_dense_baseline,C001,course_specific,Does MAC offer B.Sc Electronics?,61,244;242;1445;1181;1461,1.9614,15.79,1,1,1,1.0,1.0,0.082,1.0
+A_dense_baseline,C002,course_specific,Is B.Com.(H) available at MAC?,990,241;115;240;274;336,1.1459,15.33,1,1,1,1.0,0.8,0.004,0.8688
+A_dense_baseline,C003,course_specific,Does MAC have B.A. English?,108,513;514;336;337;1445,2.1097,15.77,1,1,1,1.0,1.0,0.0463,1.0
+A_dense_baseline,C004,course_specific,Is B.A. Journalism available at MAC?,58,510;145;509;430;426,1.5538,16.85,1,1,1,1.0,1.0,0.0862,1.0
+A_dense_baseline,C005,course_specific,Does MAC offer B.Sc Mathematics?,106,573;574;205;204;322,2.3684,16.08,1,1,1,1.0,0.8,0.0377,0.8688
+A_dense_baseline,C006,course_specific,Is B.A. Hindi offered at MAC?,93,678;679;1445;1195;1040,1.5714,13.11,1,1,1,1.0,1.0,0.0538,1.0
+A_dense_baseline,C007,course_specific,Does MAC have Political Science course?,82,1178;142;1177;553;558,1.6946,12.8,1,1,1,1.0,1.0,0.061,1.0
+A_dense_baseline,C008,course_specific,Is B.A. Business Economics available at MAC?,59,217;215;1445;11;254,1.5497,13.94,1,1,1,1.0,0.8,0.0678,0.8688
+A_dense_baseline,C009,course_specific,Does MAC offer Physical Science?,28,274;245;955;529;67,1.1276,11.94,0,0,1,0.25,0.2,0.0357,0.1461
+A_dense_baseline,C010,course_specific,Can I study Electronics at MAC?,61,318;244;242;1181;1182,2.0922,13.05,1,1,1,1.0,1.0,0.082,1.0
+A_dense_baseline,C011,course_specific,Does MAC have BCom Honours?,990,575;955;67;567;63,1.1538,14.26,0,1,1,0.5,0.8,0.004,0.6608
+A_dense_baseline,C012,course_specific,Is English honours available at MAC?,108,514;513;336;334;1445,1.5906,13.35,1,1,1,1.0,1.0,0.0463,1.0
+A_dense_baseline,C013,course_specific,Can I study journalism at MAC?,58,510;509;145;430;426,2.0551,14.62,1,1,1,1.0,1.0,0.0862,1.0
+A_dense_baseline,C014,course_specific,Does MAC offer BSc Honours in Electronics?,61,318;244;242;1445;1181,2.1029,12.45,1,1,1,1.0,1.0,0.082,1.0
+A_dense_baseline,C015,course_specific,Is mathematics available at MAC college?,106,205;322;323;807;1048,1.5916,12.45,1,1,1,1.0,0.8,0.0377,0.786
+A_dense_baseline,C016,course_specific,Does MAC offer Hindi Honours?,93,1445;1040;8;9;1195,1.9263,13.44,1,1,1,1.0,1.0,0.0538,1.0
+A_dense_baseline,C017,course_specific,Can I study Political Science at MAC?,82,1177;1178;550;553;142,1.67,14.0,1,1,1,1.0,1.0,0.061,1.0
+A_dense_baseline,C018,course_specific,Is BBE course available at MAC?,59,214;1191;274;1189;338,1.3999,12.56,1,1,1,1.0,0.6,0.0508,0.6992
+A_dense_baseline,C019,course_specific,Does MAC have Physical Science BSc?,28,575;955;67;529;63,1.1378,13.4,0,0,1,0.25,0.4,0.0714,0.2773
+A_dense_baseline,C020,course_specific,Can I do B.Com at MAC?,990,651;659;241;240;13,0.9966,11.23,1,1,1,1.0,1.0,0.0051,1.0
+A_dense_baseline,C022,course_specific,What subjects are in B.Sc Physical Science at MAC?,28,344;573;574;955;529,1.5416,12.9,0,0,1,0.2,0.2,0.0357,0.1312
+A_dense_baseline,C078,course_specific,Is B.A. Political Science honours available at MAC?,82,1445;1177;553;1461;1040,1.4026,13.49,1,1,1,1.0,1.0,0.061,1.0
+A_dense_baseline,D002,department_specific,Who are the faculty in Electronics department of MAC?,66,318;244;242;1445;42,1.6435,14.6,1,1,1,1.0,0.4,0.0303,0.4852
+A_dense_baseline,D003,department_specific,What courses does Electronics department offer at MAC?,61,318;244;245;1181;1182,1.6152,15.66,1,1,1,1.0,1.0,0.082,1.0
+A_dense_baseline,D006,department_specific,What does the Commerce department at MAC offer?,990,115;241;114;240;11,1.6175,16.73,1,1,1,1.0,1.0,0.0051,1.0
+A_dense_baseline,D007,department_specific,What courses are offered by English department at MAC?,108,514;513;333;336;1171,1.6234,16.71,1,1,1,1.0,1.0,0.0463,1.0
+A_dense_baseline,D008,department_specific,What does the Hindi department offer at MAC?,93,679;678;1445;513;115,1.5929,16.14,1,1,1,1.0,0.6,0.0323,0.7227
+A_dense_baseline,D009,department_specific,What does the Mathematics department offer at MAC?,106,573;574;205;204;325,1.8409,15.89,1,1,1,1.0,1.0,0.0472,1.0
+A_dense_baseline,D010,department_specific,What does the Journalism department at MAC offer?,58,510;145;509;430;428,1.5666,12.37,1,1,1,1.0,1.0,0.0862,1.0
+A_dense_baseline,D011,department_specific,What course does Political Science department offer?,82,1445;142;1177;1178;558,1.4045,11.95,1,1,1,1.0,1.0,0.061,1.0
+A_dense_baseline,D012,department_specific,What does the Business Economics department offer at MAC?,59,343;215;217;1445;11,1.9813,16.68,1,1,1,1.0,1.0,0.0847,1.0
+A_dense_baseline,D018,department_specific,What course does Physics department offer at MAC?,28,211;245;39;41;1183,1.5857,15.33,0,0,1,0.2,0.2,0.0357,0.1312
+A_dense_baseline,D019,department_specific,What does Chemistry department offer at MAC?,28,532;528;1183;584;100,1.3918,15.03,0,1,1,0.5,0.4,0.0714,0.3836
+A_dense_baseline,D022,department_specific,Does MAC have a Computer Science department?,77,274;245;63;65;955,2.1304,14.91,1,1,1,1.0,1.0,0.0649,1.0
+A_dense_baseline,D024,department_specific,Does MAC have a Biology department?,12,315;314;100;99;87,1.8347,14.63,1,1,1,1.0,1.0,0.4167,1.0
+A_dense_baseline,D025,department_specific,Does MAC have an Economics department?,79,215;222;1445;254;253,2.0055,12.87,1,1,1,1.0,1.0,0.0633,1.0
+A_dense_baseline,D031,department_specific,Does MAC have a Physics department?,40,345;245;41;39;1183,2.2268,12.72,1,1,1,1.0,0.8,0.1,0.8304
+A_dense_baseline,D032,department_specific,Does MAC have a Chemistry department?,38,532;528;100;1183;99,1.8841,15.86,1,1,1,1.0,1.0,0.1316,1.0
+A_dense_baseline,D033,department_specific,Does MAC have a Mathematics department?,106,573;574;205;204;325,2.3301,16.93,1,1,1,1.0,1.0,0.0472,1.0
+A_dense_baseline,D034,department_specific,Does MAC have an English department?,108,514;513;336;340;1445,2.1032,15.52,1,1,1,1.0,0.8,0.037,0.8539
+A_dense_baseline,D035,department_specific,Does MAC have a Hindi department?,93,679;678;1445;112;672,2.085,15.71,1,1,1,1.0,1.0,0.0538,1.0
+A_dense_baseline,D036,department_specific,Does MAC have a History department?,55,227;56;60;426;1048,2.0348,15.59,1,1,1,1.0,0.8,0.0727,0.8304
+A_dense_baseline,D037,department_specific,Does MAC have a Journalism department?,58,510;145;509;430;424,2.0451,14.87,1,1,1,1.0,1.0,0.0862,1.0
+A_dense_baseline,D038,department_specific,Does MAC have a Political Science department?,82,1178;1177;553;142;558,1.6791,16.62,1,1,1,1.0,1.0,0.061,1.0
+A_dense_baseline,D039,department_specific,Does MAC have a Physical Education department?,31,1445;520;519;51;1188,1.8716,15.05,1,1,1,1.0,1.0,0.1613,1.0
+A_dense_baseline,D040,department_specific,Does MAC have a Commerce department?,119,115;114;241;240;11,2.1028,12.58,1,1,1,1.0,1.0,0.042,1.0
+A_dense_baseline,D046,department_specific,Who teaches Electronics at MAC?,66,318;244;242;1182;1181,1.6522,12.37,1,1,1,1.0,0.4,0.0303,0.4852
+B_bm25_only,F001,factual,What is the address of Maharaja Agrasen College?,66,222;216;55;1044;761,1.519,8.36,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F002,factual,What is the official website of MAC?,64,1464;1039;792;1430;1016,1.2871,7.43,0,0,1,0.25,0.4,0.0312,0.2773
+B_bm25_only,F003,factual,Which university is MAC affiliated to?,522,650;657;1026;1033;92,1.3643,6.29,0,0,1,0.25,0.2,0.0019,0.1461
+B_bm25_only,F006,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;1379;12;1213,1.299,7.54,0,1,1,0.3333,0.4,0.25,0.3008
+B_bm25_only,F007,factual,Where is Maharaja Agrasen College located?,66,244;1029;11;690;543,1.0783,6.87,0,0,1,0.25,0.2,0.0152,0.1461
+B_bm25_only,F008,factual,What does MAC stand for?,645,657;650;996;847;1180,1.3779,5.05,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F009,factual,What is the full name of MAC college?,645,12;650;11;430;92,1.7523,7.34,1,1,1,1.0,0.6,0.0047,0.6399
+B_bm25_only,F010,factual,What is the pin code of Maharaja Agrasen College?,66,12;1180;244;11;1239,1.1871,6.44,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F014,factual,What is the accreditation status of MAC?,8,12;11;650;92;91,1.7441,6.7,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F015,factual,Is MAC affiliated to Delhi University?,1383,650;657;1033;1211;803,1.3033,4.15,1,1,1,1.0,1.0,0.0036,1.0
+B_bm25_only,F016,factual,What is the location of MAC college?,66,1240;990;650;131;948,1.1524,6.58,0,0,1,0.2,0.2,0.0152,0.1312
+B_bm25_only,F017,factual,Tell me the address of MAC,66,222;216;761;55;797,1.4994,6.37,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F018,factual,What is MAC college website?,64,792;1240;996;1245;1430,1.0953,5.07,0,0,1,0.2,0.2,0.0156,0.1312
+B_bm25_only,F020,factual,What university does MAC belong to?,522,657;650;1180;996;12,1.52,4.69,0,0,1,0.2,0.2,0.0019,0.1312
+B_bm25_only,F021,factual,What is Maharaja Agrasen College known for?,8,12;11;650;244;334,1.7125,6.66,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F025,factual,Where exactly is Maharaja Agrasen College situated?,66,244;148;11;543;242,1.0325,5.52,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F027,factual,What is MAC full form in college?,645,650;12;11;92;657,1.6802,6.57,0,1,1,0.5,0.6,0.0047,0.5296
+B_bm25_only,F029,factual,What is the grade of MAC in NAAC?,8,656;650;544;12;792,1.22,6.9,0,0,1,0.2,0.2,0.125,0.1312
+B_bm25_only,F030,factual,Is Maharaja Agrasen College part of Delhi University?,1443,315;314;865;802;477,1.0383,5.38,1,1,1,1.0,1.0,0.0035,1.0
+B_bm25_only,F032,factual,Give me the website of MAC,64,1419;797;1429;777;779,1.2062,5.7,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F033,factual,What is the postal address of MAC?,66,222;216;55;761;1240,1.4309,7.14,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F034,factual,Tell me about Maharaja Agrasen College,66,797;1419;777;779;546,1.0,5.37,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F035,factual,What is the official website of Maharaja Agrasen College Delhi?,64,1039;1350;1464;1447;1430,1.3815,7.59,0,0,1,0.2,0.2,0.0156,0.1312
+B_bm25_only,F036,factual,What is MAC accreditation?,8,12;650;11;655;92,1.5362,5.21,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F037,factual,What stream does MAC offer?,73,661;657;847;1180;1167,1.4093,6.32,0,1,1,0.3333,0.4,0.0274,0.3156
+B_bm25_only,F038,factual,Is MAC college in Delhi?,66,650;657;92;91;785,1.4375,5.37,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F039,factual,What is the affiliation of MAC?,522,12;11;650;92;91,1.7441,7.94,1,1,1,1.0,0.4,0.0038,0.5531
+B_bm25_only,F040,factual,How many streams does MAC offer?,73,661;657;425;847;11,1.4545,5.47,0,0,1,0.25,0.2,0.0137,0.1461
+B_bm25_only,F041,factual,What is MAC DU?,13,650;655;12;1180;1058,1.6335,3.95,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F043,factual,Where is MAC college Delhi?,66,690;803;1430;948;1016,1.3951,4.7,1,1,1,1.0,1.0,0.0758,1.0
+B_bm25_only,F046,factual,Is MAC NAAC accredited?,8,1379;650;1205;544;655,1.35,4.04,1,1,1,1.0,0.4,0.25,0.5087
+B_bm25_only,F047,factual,What is the DU college MAC?,1298,650;656;1180;12;92,1.2916,4.3,1,1,1,1.0,1.0,0.0039,1.0
+B_bm25_only,F048,factual,Where to find information about MAC college?,64,92;91;1245;14;1036,1.2453,4.82,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F049,factual,What is the address of MAC Delhi?,66,222;55;761;948;685,1.4309,4.91,0,0,1,0.25,0.2,0.0152,0.1461
+B_bm25_only,F052,factual,Which area is Maharaja Agrasen College in?,66,323;56;39;63;327,1.0713,4.3,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F053,factual,What is the accreditation of MAC college?,8,12;11;650;92;91,1.7523,4.54,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F054,factual,What does Maharaja Agrasen College offer?,73,661;657;996;847;12,1.1298,4.27,0,0,1,0.25,0.2,0.0137,0.1461
+B_bm25_only,F055,factual,Which university is MAC a part of?,522,561;67;63;323;1073,1.0,3.68,1,1,1,1.0,0.6,0.0057,0.6399
+B_bm25_only,F057,factual,Is MAC affiliated to DU?,1372,650;657;92;1033;398,1.6,3.98,1,1,1,1.0,1.0,0.0036,1.0
+B_bm25_only,F058,factual,What is MAC college address Delhi?,66,55;1240;803;996;1257,1.0763,4.18,0,1,1,0.3333,0.4,0.0303,0.3008
+B_bm25_only,F059,factual,What is the website link of MAC college?,64,1457;935;876;944;682,1.3679,7.26,1,1,1,1.0,0.8,0.0625,0.8539
+B_bm25_only,F060,factual,Which district is MAC college in?,328,650;657;369;359;92,1.2177,5.73,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,F061,factual,How many departments are there in MAC?,59,11;529;997;522;1155,1.3126,6.17,1,1,1,1.0,0.4,0.0339,0.4704
+B_bm25_only,F075,factual,Does MAC have a website?,64,657;650;1442;1245;1466,1.3675,3.78,1,1,1,1.0,0.8,0.0625,0.8539
+B_bm25_only,L001,listing,List all departments in Maharaja Agrasen College,59,64;68;965;1072;1423,1.2905,4.73,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L002,listing,What are all the courses offered at MAC?,59,955;543;1180;529;652,1.3357,5.4,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L003,listing,List all undergraduate courses in MAC,59,543;131;133;652;649,1.265,4.48,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L004,listing,What are the science courses at MAC?,28,1180;652;529;955;63,1.25,5.9,0,1,1,0.3333,0.4,0.0714,0.3008
+B_bm25_only,L005,listing,List all arts courses at Maharaja Agrasen College,59,343;342;543;541;133,1.7647,5.14,1,1,1,1.0,0.4,0.0339,0.5531
+B_bm25_only,L006,listing,What commerce courses does MAC offer?,990,344;1180;114;241;240,2.405,4.64,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,L007,listing,List all the departments of MAC college,59,131;64;68;132;1048,1.25,5.71,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L008,listing,What programmes are available at MAC?,59,1180;657;1448;426;650,1.25,4.6,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L009,listing,List all faculty of department of electronics,66,244;242;8;1445;38,1.8657,5.12,0,0,1,0.25,0.2,0.0152,0.1461
+B_bm25_only,L010,listing,What are the B.Sc courses at MAC?,28,529;1180;1341;652;526,1.251,5.14,1,1,1,1.0,0.6,0.1071,0.6399
+B_bm25_only,L011,listing,List all B.A. courses at MAC,59,543;131;133;965;337,1.274,4.21,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L012,listing,What departments does MAC have?,59,657;847;650;1180;996,1.3405,4.15,0,1,1,0.5,0.2,0.0169,0.214
+B_bm25_only,L013,listing,List all courses available in science stream at MAC,28,657;131;650;133;529,1.3321,8.32,0,0,1,0.2,0.2,0.0357,0.1312
+B_bm25_only,L015,listing,What are the programmes offered by MAC?,59,955;1180;12;524;430,1.3414,5.45,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L017,listing,What courses are offered in arts stream?,59,955;1040;546;1155;522,1.347,5.31,0,0,1,0.25,0.2,0.0169,0.1461
+B_bm25_only,L019,listing,What are the undergraduate programmes at MAC?,59,543;652;649;1180;244,1.4769,5.0,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L021,listing,What science departments does MAC have?,183,657;847;650;1180;524,1.2665,5.22,0,1,1,0.5,0.2,0.0055,0.214
+B_bm25_only,L023,listing,What are the arts departments at MAC?,59,343;1180;542;546;1040,1.7266,5.14,1,1,1,1.0,0.2,0.0169,0.3392
+B_bm25_only,L025,listing,What are all BA honours courses at MAC?,59,574;573;1341;955;524,1.6778,5.22,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L027,listing,Which courses are available at MAC in commerce?,990,1129;13;131;1180;133,1.6664,5.54,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,L029,listing,What BSc courses does MAC offer?,28,657;661;955;1180;1341,1.4471,4.2,0,0,1,0.2,0.2,0.0357,0.1312
+B_bm25_only,L030,listing,What are the departments in MAC college Delhi?,59,12;1180;68;11;426,1.3189,5.3,1,1,1,1.0,0.4,0.0339,0.4852
+B_bm25_only,L031,listing,List all courses in Maharaja Agrasen College,59,131;337;965;955;133,1.2291,4.31,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L032,listing,What are the available programmes at MAC?,59,1180;657;426;1448;1341,1.25,5.19,0,0,1,0.2,0.2,0.0169,0.1312
+B_bm25_only,L033,listing,List all the courses offered by MAC college,59,955;131;133;337;1155,1.3524,5.6,0,0,1,0.2,0.2,0.0169,0.1312
+B_bm25_only,L034,listing,What all departments are there in MAC?,59,524;522;1180;1155;64,1.4514,5.15,0,0,1,0.25,0.2,0.0169,0.1461
+B_bm25_only,L035,listing,List the science departments at Maharaja Agrasen College,183,543;65;64;739;1072,1.4886,6.82,0,1,1,0.5,0.4,0.0109,0.3836
+B_bm25_only,L036,listing,Which are the arts courses in MAC?,59,955;542;1040;561;338,1.3561,5.36,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L037,listing,What are all the subjects at MAC college?,59,1180;426;12;92;91,1.0,4.69,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L038,listing,List all programmes in MAC Delhi,59,131;965;1016;953;1430,1.0662,4.36,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L039,listing,What courses are available at MAC college for science students?,28,1180;657;652;529;955,1.25,6.18,0,0,1,0.25,0.2,0.0357,0.1461
+B_bm25_only,L040,listing,List all departments in MAC DU,59,661;650;64;68;131,1.2579,5.97,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L041,listing,What are the courses for arts students at MAC?,59,1180;652;1040;546;542,1.25,7.64,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L042,listing,List the commerce departments at MAC,59,131;133;1024;1154;13,1.7,6.06,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L043,listing,What are all offered subjects at Maharaja Agrasen College?,59,955;543;12;1180;426,1.3644,7.4,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L044,listing,Give me a list of all courses at MAC,59,543;131;133;337;63,1.2936,6.95,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L045,listing,Which departments are available in MAC college?,59,657;561;650;1073;1172,1.3981,7.86,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L046,listing,What are the B.Com courses at MAC?,990,1180;652;1341;12;426,1.25,7.65,1,1,1,1.0,0.8,0.004,0.786
+B_bm25_only,L047,listing,List all the disciplines available at MAC,59,131;133;657;1048;965,1.2368,6.01,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L048,listing,What are the courses for commerce students at MAC?,990,1180;11;12;131;133,1.7,6.29,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,L049,listing,List all UG courses in MAC,59,131;8;657;650;133,1.25,4.59,0,1,1,0.5,0.2,0.0169,0.214
+B_bm25_only,L050,listing,What streams are available at Maharaja Agrasen College?,73,1180;652;12;1239;425,1.2211,5.29,1,1,1,1.0,0.2,0.0137,0.3392
+B_bm25_only,L052,listing,What are all the honours courses at MAC?,59,543;1180;215;217;63,1.3188,6.44,0,1,1,0.3333,0.4,0.0339,0.3156
+B_bm25_only,L053,listing,List all courses in science stream at MAC college,28,131;133;63;529;965,1.25,5.87,0,1,1,0.3333,0.4,0.0714,0.3156
+B_bm25_only,L054,listing,What humanities courses does MAC offer?,178,657;661;1180;1167;847,1.4471,4.6,0,0,1,0.2,0.2,0.0056,0.1312
+B_bm25_only,L055,listing,List all departments in science at MAC,183,64;131;68;1048;965,1.2064,5.01,1,1,1,1.0,0.6,0.0164,0.6548
+B_bm25_only,L056,listing,What all courses can I study at MAC?,59,1180;543;11;650;661,1.25,6.1,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L057,listing,What are the departments in arts at MAC?,59,542;426;1040;1180;546,1.2753,6.02,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L058,listing,List all the available courses in MAC college Delhi,59,657;650;131;955;965,1.324,6.01,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L059,listing,What are the subjects offered in MAC?,59,955;12;426;1180;11,1.4543,8.16,0,1,1,0.5,0.4,0.0339,0.3452
+B_bm25_only,L060,listing,List all departments and courses in MAC,59,64;657;68;1048;650,1.2698,5.97,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L061,listing,Which BSc honours courses are in MAC?,61,955;67;1341;1445;63,1.5,5.57,0,0,1,0.25,0.2,0.0164,0.1461
+B_bm25_only,L062,listing,What are the courses under arts stream at MAC?,59,1180;652;1040;336;542,1.25,5.84,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L063,listing,List all BA programmes at MAC college,59,574;573;1341;131;955,1.7203,4.79,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L064,listing,What courses are available under science at MAC?,28,1180;657;529;652;1341,1.25,5.8,0,1,1,0.3333,0.4,0.0714,0.3008
+B_bm25_only,L065,listing,List all the teaching departments in MAC,59,1072;333;64;68;131,1.25,6.03,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L066,listing,What is the list of courses at Maharaja Agrasen College?,59,543;541;1180;337;12,1.4716,7.39,0,0,1,0.2,0.2,0.0169,0.1312
+B_bm25_only,L067,listing,List BSc courses in MAC,28,955;1341;1445;657;650,1.5,4.41,0,1,1,0.5,0.4,0.0714,0.3836
+B_bm25_only,L068,listing,What are all the academic programmes in MAC?,59,542;1180;561;522;945,1.2822,7.13,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L069,listing,List all honours programmes at MAC,59,131;133;217;334;965,1.25,6.05,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L070,listing,Which departments does Maharaja Agrasen College have for arts students?,59,343;342;546;847;1073,1.9073,5.82,1,1,1,1.0,0.6,0.0508,0.6992
+B_bm25_only,L071,listing,What are all the departments in MAC for science?,183,64;68;955;1180;1445,1.3051,6.27,1,1,1,1.0,0.8,0.0219,0.8539
+B_bm25_only,L072,listing,List all BCom courses at MAC,990,955;543;131;133;8,1.3638,5.83,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,L073,listing,What are the science subjects at MAC?,183,426;1180;12;37;423,1.3086,5.71,0,0,1,0.25,0.2,0.0055,0.1461
+B_bm25_only,L074,listing,List all available undergraduate programmes at Maharaja Agrasen College,59,543;541;133;652;936,1.546,6.02,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L075,listing,What courses does MAC offer for arts students?,59,343;342;657;661;1180,1.6011,5.1,1,1,1,1.0,0.4,0.0339,0.5531
+B_bm25_only,L077,listing,What BA honours courses are available at MAC?,59,574;573;1341;955;524,1.7336,5.34,0,1,1,0.3333,0.2,0.0169,0.1696
+B_bm25_only,L078,listing,List all the subjects offered at MAC college,59,1065;955;426;1069;131,1.25,5.16,1,1,1,1.0,0.2,0.0169,0.3392
+B_bm25_only,L079,listing,What are the streams in MAC?,73,547;542;425;92;91,1.2076,3.68,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,L080,listing,List all courses in commerce at MAC college,990,131;133;1180;1129;24,1.7,5.06,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,E002,entity,Who is Dr. Amit Pundir?,117,318;115;500;113;1186,2.3,3.72,1,1,1,1.0,1.0,0.0427,1.0
+B_bm25_only,E003,entity,Who is Dr. Geetika Jain Saxena?,115,318;671;114;205;204,2.3,3.74,1,1,1,1.0,1.0,0.0435,1.0
+B_bm25_only,E008,entity,Who is Dr. Amit Pundir at MAC?,117,318;115;113;500;1182,2.1012,3.89,1,1,1,1.0,1.0,0.0427,1.0
+B_bm25_only,E010,entity,What is B.Sc.(H) Electronics?,44,244;242;318;1445;1461,2.0,3.31,1,1,1,1.0,0.8,0.0909,0.8304
+B_bm25_only,E011,entity,What is B.Com.(H)?,142,12;11;1180;660;1239,1.7303,2.61,1,1,1,1.0,0.6,0.0211,0.7227
+B_bm25_only,E012,entity,What is BBE course?,59,9;8;12;244;334,1.6877,2.93,1,1,1,1.0,0.6,0.0508,0.7227
+B_bm25_only,E014,entity,What is B.Sc.(Physical Science)?,28,344;1445;315;314;526,1.5405,3.57,0,1,1,0.5,0.8,0.1429,0.6608
+B_bm25_only,E015,entity,What is B.Sc.(G) Mathematics?,60,323;321;242;12;244,1.9409,3.09,1,1,1,1.0,0.6,0.05,0.7227
+B_bm25_only,E017,entity,What is B.A.(H) Journalism?,6,343;145;510;509;423,1.918,3.93,1,1,1,1.0,0.2,0.1667,0.3392
+B_bm25_only,E018,entity,What is B.A.(H) English?,9,513;514;334;337;1155,1.7,3.55,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,E019,entity,What is B.A.(H) Hindi?,8,678;679;1445;438;1239,1.7014,2.97,0,0,0,0.0,0.0,0.0,0.0
+B_bm25_only,E020,entity,What is B.A.(H) Political Science?,87,344;553;1221;550;1445,2.0229,3.22,1,1,1,1.0,1.0,0.0575,1.0
+B_bm25_only,E025,entity,What is B.A.(H) Business Economics?,59,12;217;215;11;343,1.95,3.58,1,1,1,1.0,1.0,0.0847,1.0
+B_bm25_only,E026,entity,Who is Prof. Maneesha at MAC?,20,318;603;598;650;655,2.2298,4.93,1,1,1,1.0,0.6,0.15,0.7227
+B_bm25_only,E028,entity,Who is Mr. Paramjeet Singh at MAC?,130,318;274;205;145;204,1.3113,3.88,1,1,1,1.0,1.0,0.0385,1.0
+B_bm25_only,E037,entity,What is Physical Science course?,28,344;1239;1445;38;1241,1.5301,3.53,0,1,1,0.3333,0.2,0.0357,0.1696
+B_bm25_only,E038,entity,Who is Dr. Natasha at MAC?,107,318;657;650;186;845,1.886,3.93,1,1,1,1.0,0.4,0.0187,0.4852
+B_bm25_only,E041,entity,Who is Prof. Praveen Kant Pandey?,41,318;119;679;678;117,2.3,3.68,1,1,1,1.0,1.0,0.122,1.0
+B_bm25_only,E044,entity,Who is Dr. Chhavi Bhatnagar?,214,318;540;539;1186;1401,2.3,3.03,1,1,1,1.0,0.8,0.0187,0.8688
+B_bm25_only,E057,entity,What is mac.du.ac.in?,64,650;655;1058;1456;1457,1.8586,4.01,1,1,1,1.0,1.0,0.0781,1.0
+B_bm25_only,C001,course_specific,Does MAC offer B.Sc Electronics?,61,847;318;244;242;38,2.2,3.89,1,1,1,1.0,1.0,0.082,1.0
+B_bm25_only,C002,course_specific,Is B.Com.(H) available at MAC?,990,657;650;340;1341;46,1.55,4.04,0,1,1,0.5,0.6,0.003,0.4913
+B_bm25_only,C003,course_specific,Does MAC have B.A. English?,108,847;513;514;337;1341,2.2,3.34,1,1,1,1.0,1.0,0.0463,1.0
+B_bm25_only,C004,course_specific,Is B.A. Journalism available at MAC?,58,426;423;145;510;1341,1.9,3.77,1,1,1,1.0,1.0,0.0862,1.0
+B_bm25_only,C005,course_specific,Does MAC offer B.Sc Mathematics?,106,847;204;205;323;38,2.2,3.48,1,1,1,1.0,1.0,0.0472,1.0
+B_bm25_only,C006,course_specific,Is B.A. Hindi offered at MAC?,93,678;679;1445;1042;1195,1.7757,3.83,1,1,1,1.0,1.0,0.0538,1.0
+B_bm25_only,C007,course_specific,Does MAC have Political Science course?,82,847;1341;1445;1178;9,2.2,6.34,1,1,1,1.0,1.0,0.061,1.0
+B_bm25_only,C008,course_specific,Is B.A. Business Economics available at MAC?,59,343;215;217;1341;1445,2.1213,4.76,1,1,1,1.0,1.0,0.0847,1.0
+B_bm25_only,C009,course_specific,Does MAC offer Physical Science?,28,344;847;661;43;657,1.4046,3.62,0,1,1,0.5,0.2,0.0357,0.214
+B_bm25_only,C010,course_specific,Can I study Electronics at MAC?,61,1182;318;243;244;599,2.2,4.22,1,1,1,1.0,1.0,0.082,1.0
+B_bm25_only,C011,course_specific,Does MAC have BCom Honours?,990,9;657;8;955;650,1.25,3.97,1,1,1,1.0,0.8,0.004,0.786
+B_bm25_only,C012,course_specific,Is English honours available at MAC?,108,334;332;1172;1170;1341,2.0,4.51,1,1,1,1.0,1.0,0.0463,1.0
+B_bm25_only,C013,course_specific,Can I study journalism at MAC?,58,426;145;423;510;1341,2.4,3.97,1,1,1,1.0,1.0,0.0862,1.0
+B_bm25_only,C014,course_specific,Does MAC offer BSc Honours in Electronics?,61,1445;847;318;38;693,2.2665,4.48,1,1,1,1.0,1.0,0.082,1.0
+B_bm25_only,C015,course_specific,Is mathematics available at MAC college?,106,204;205;323;321;657,1.7666,5.29,1,1,1,1.0,0.8,0.0377,0.8688
+B_bm25_only,C016,course_specific,Does MAC offer Hindi Honours?,93,847;678;679;9;8,2.2,4.17,1,1,1,1.0,1.0,0.0538,1.0
+B_bm25_only,C017,course_specific,Can I study Political Science at MAC?,82,1178;1341;558;1445;1112,2.2,5.47,1,1,1,1.0,1.0,0.061,1.0
+B_bm25_only,C018,course_specific,Is BBE course available at MAC?,59,214;657;1195;650;1189,1.7253,4.67,1,1,1,1.0,0.6,0.0508,0.6399
+B_bm25_only,C019,course_specific,Does MAC have Physical Science BSc?,28,344;1341;1445;847;657,1.4046,3.81,0,1,1,0.5,0.6,0.1071,0.5296
+B_bm25_only,C020,course_specific,Can I do B.Com at MAC?,990,661;656;15;92;1077,1.335,2.93,0,1,1,0.5,0.6,0.003,0.5148
+B_bm25_only,C022,course_specific,What subjects are in B.Sc Physical Science at MAC?,28,1445;529;526;1341;1069,1.3208,5.24,1,1,1,1.0,1.0,0.1786,1.0
+B_bm25_only,C078,course_specific,Is B.A. Political Science honours available at MAC?,82,553;550;1177;1445;426,1.7,4.34,1,1,1,1.0,0.8,0.0488,0.8688
+B_bm25_only,D002,department_specific,Who are the faculty in Electronics department of MAC?,66,244;242;1182;42;38,1.8029,8.13,0,1,1,0.3333,0.2,0.0152,0.1696
+B_bm25_only,D003,department_specific,What courses does Electronics department offer at MAC?,61,318;847;38;244;242,1.8398,5.82,1,1,1,1.0,1.0,0.082,1.0
+B_bm25_only,D006,department_specific,What does the Commerce department at MAC offer?,990,1180;12;11;847;131,1.7,5.39,1,1,1,1.0,1.0,0.0051,1.0
+B_bm25_only,D007,department_specific,What courses are offered by English department at MAC?,108,514;513;1155;1341;334,1.7702,6.33,1,1,1,1.0,1.0,0.0463,1.0
+B_bm25_only,D008,department_specific,What does the Hindi department offer at MAC?,93,847;678;679;1445;1166,1.6639,6.04,1,1,1,1.0,1.0,0.0538,1.0
+B_bm25_only,D009,department_specific,What does the Mathematics department offer at MAC?,106,38;847;215;323;321,1.6769,5.04,1,1,1,1.0,1.0,0.0472,1.0
+B_bm25_only,D010,department_specific,What does the Journalism department at MAC offer?,58,426;423;847;145;1445,1.9,4.56,1,1,1,1.0,1.0,0.0862,1.0
+B_bm25_only,D011,department_specific,What course does Political Science department offer?,82,847;1178;1445;426;553,1.7,4.37,1,1,1,1.0,0.8,0.0488,0.8539
+B_bm25_only,D012,department_specific,What does the Business Economics department offer at MAC?,59,215;217;12;847;11,1.8995,5.14,1,1,1,1.0,1.0,0.0847,1.0
+B_bm25_only,D018,department_specific,What course does Physics department offer at MAC?,28,43;847;38;211;242,1.7135,4.41,0,1,1,0.5,0.2,0.0357,0.214
+B_bm25_only,D019,department_specific,What does Chemistry department offer at MAC?,28,847;526;529;1118;661,1.7,5.23,1,1,1,1.0,0.6,0.1071,0.7227
+B_bm25_only,D022,department_specific,Does MAC have a Computer Science department?,77,847;274;955;42;323,2.2,5.26,1,1,1,1.0,1.0,0.0649,1.0
+B_bm25_only,D024,department_specific,Does MAC have a Biology department?,12,344;315;314;87;100,2.5801,4.06,1,1,1,1.0,1.0,0.4167,1.0
+B_bm25_only,D025,department_specific,Does MAC have an Economics department?,79,847;215;253;218;254,2.2,4.96,1,1,1,1.0,1.0,0.0633,1.0
+B_bm25_only,D031,department_specific,Does MAC have a Physics department?,40,211;847;345;42;38,2.2233,4.96,1,1,1,1.0,1.0,0.125,1.0
+B_bm25_only,D032,department_specific,Does MAC have a Chemistry department?,38,847;528;526;1118;1117,2.2,4.26,1,1,1,1.0,1.0,0.1316,1.0
+B_bm25_only,D033,department_specific,Does MAC have a Mathematics department?,106,204;847;205;323;321,2.2017,4.73,1,1,1,1.0,1.0,0.0472,1.0
+B_bm25_only,D034,department_specific,Does MAC have an English department?,108,847;513;337;514;334,2.2,4.04,1,1,1,1.0,1.0,0.0463,1.0
+B_bm25_only,D035,department_specific,Does MAC have a Hindi department?,93,847;678;679;438;8,2.2,3.38,1,1,1,1.0,1.0,0.0538,1.0
+B_bm25_only,D036,department_specific,Does MAC have a History department?,55,227;426;56;54;1049,2.3873,3.68,1,1,1,1.0,1.0,0.0909,1.0
+B_bm25_only,D037,department_specific,Does MAC have a Journalism department?,58,847;145;426;430;510,2.2,3.32,1,1,1,1.0,1.0,0.0862,1.0
+B_bm25_only,D038,department_specific,Does MAC have a Political Science department?,82,847;1341;558;1445;1178,2.2,3.48,1,1,1,1.0,1.0,0.061,1.0
+B_bm25_only,D039,department_specific,Does MAC have a Physical Education department?,31,344;520;519;1445;1161,2.4648,3.59,1,1,1,1.0,1.0,0.1613,1.0
+B_bm25_only,D040,department_specific,Does MAC have a Commerce department?,119,847;113;114;241;240,2.2,3.3,1,1,1,1.0,1.0,0.042,1.0
+B_bm25_only,D046,department_specific,Who teaches Electronics at MAC?,66,1182;318;244;242;8,1.7,4.67,1,1,1,1.0,0.4,0.0303,0.5531
+C_hybrid_rrf,F001,factual,What is the address of Maharaja Agrasen College?,66,222;216;55;59;649,0.9583,18.58,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F002,factual,What is the official website of MAC?,64,1245;1464;1039;792;1430,0.7251,19.39,0,0,1,0.2,0.2,0.0156,0.1312
+C_hybrid_rrf,F003,factual,Which university is MAC affiliated to?,522,650;657;547;1026;1211,0.7948,17.59,0,0,1,0.2,0.2,0.0019,0.1312
+C_hybrid_rrf,F006,factual,What is the NAAC grade of Maharaja Agrasen College?,8,541;544;855;244;854,1.0993,19.37,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F007,factual,Where is Maharaja Agrasen College located?,66,1447;543;690;1036;1350,0.6818,16.67,1,1,1,1.0,0.6,0.0455,0.6399
+C_hybrid_rrf,F008,factual,What does MAC stand for?,645,657;650;430;12;488,0.8344,16.43,0,0,1,0.25,0.2,0.0016,0.1461
+C_hybrid_rrf,F009,factual,What is the full name of MAC college?,645,12;650;11;468;92,1.1881,19.28,1,1,1,1.0,0.8,0.0062,0.786
+C_hybrid_rrf,F010,factual,What is the pin code of Maharaja Agrasen College?,66,543;541;92;91;468,0.6807,18.07,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F014,factual,What is the accreditation status of MAC?,8,12;11;650;92;91,1.1881,18.48,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F015,factual,Is MAC affiliated to Delhi University?,1383,650;657;1211;803;1245,0.763,17.32,1,1,1,1.0,1.0,0.0036,1.0
+C_hybrid_rrf,F016,factual,What is the location of MAC college?,66,131;1240;1245;650;990,0.7482,19.54,0,1,1,0.3333,0.2,0.0152,0.1696
+C_hybrid_rrf,F017,factual,Tell me the address of MAC,66,222;216;387;55;59,0.9613,18.51,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F018,factual,What is MAC college website?,64,1245;803;1442;134;131,0.8555,15.79,0,1,1,0.3333,0.2,0.0156,0.1696
+C_hybrid_rrf,F020,factual,What university does MAC belong to?,522,657;650;547;1024;1026,0.8381,18.3,0,0,1,0.25,0.2,0.0019,0.1461
+C_hybrid_rrf,F021,factual,What is Maharaja Agrasen College known for?,8,244;334;12;11;650,1.2046,20.81,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F025,factual,Where exactly is Maharaja Agrasen College situated?,66,548;543;468;244;242,0.6829,19.56,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F027,factual,What is MAC full form in college?,645,650;12;11;92;1061,1.1527,21.33,0,1,1,0.5,0.8,0.0062,0.6608
+C_hybrid_rrf,F029,factual,What is the grade of MAC in NAAC?,8,656;650;547;544;635,0.7327,17.29,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F030,factual,Is Maharaja Agrasen College part of Delhi University?,1443,477;1447;1350;12;315,0.4587,22.53,1,1,1,1.0,1.0,0.0035,1.0
+C_hybrid_rrf,F032,factual,Give me the website of MAC,64,1245;1423;1419;797;1429,0.7849,19.69,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F033,factual,What is the postal address of MAC?,66,222;216;55;759;387,0.9643,20.94,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F034,factual,Tell me about Maharaja Agrasen College,66,546;468;218;315;314,0.6613,20.05,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F035,factual,What is the official website of Maharaja Agrasen College Delhi?,64,1447;1350;1039;1464;1430,0.8665,19.05,0,0,1,0.2,0.2,0.0156,0.1312
+C_hybrid_rrf,F036,factual,What is MAC accreditation?,8,12;650;11;655;92,1.1739,15.59,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F037,factual,What stream does MAC offer?,73,661;657;220;216;1167,0.7881,17.2,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F038,factual,Is MAC college in Delhi?,66,650;657;1211;92;803,0.8,15.59,0,0,1,0.2,0.2,0.0152,0.1312
+C_hybrid_rrf,F039,factual,What is the affiliation of MAC?,522,12;11;650;468;92,1.1881,22.01,1,1,1,1.0,0.4,0.0038,0.5531
+C_hybrid_rrf,F040,factual,How many streams does MAC offer?,73,336;661;657;220;339,0.8695,18.21,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F041,factual,What is MAC DU?,13,650;655;12;468;398,1.1881,16.66,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F043,factual,Where is MAC college Delhi?,66,803;1245;944;131;682,0.8456,17.09,1,1,1,1.0,0.8,0.0606,0.8539
+C_hybrid_rrf,F046,factual,Is MAC NAAC accredited?,8,544;650;655;541;430,1.1976,19.02,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F047,factual,What is the DU college MAC?,1298,650;656;430;337;398,0.8381,19.46,1,1,1,1.0,1.0,0.0039,1.0
+C_hybrid_rrf,F048,factual,Where to find information about MAC college?,64,92;91;1245;1061;398,0.8381,18.36,0,0,1,0.2,0.2,0.0156,0.1312
+C_hybrid_rrf,F049,factual,What is the address of MAC Delhi?,66,222;682;944;770;876,0.9244,18.53,0,1,1,0.5,0.8,0.0606,0.6608
+C_hybrid_rrf,F052,factual,Which area is Maharaja Agrasen College in?,66,548;468;244;323;56,0.6316,19.76,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F053,factual,What is the accreditation of MAC college?,8,12;11;650;92;91,1.1881,18.0,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F054,factual,What does Maharaja Agrasen College offer?,73,661;657;544;541;468,0.8113,16.04,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F055,factual,Which university is MAC a part of?,522,547;67;63;1026;1211,0.6485,16.62,0,1,1,0.3333,0.4,0.0038,0.3008
+C_hybrid_rrf,F057,factual,Is MAC affiliated to DU?,1372,650;657;398;92;337,0.8459,18.9,1,1,1,1.0,1.0,0.0036,1.0
+C_hybrid_rrf,F058,factual,What is MAC college address Delhi?,66,803;1245;944;55;682,0.8289,22.48,1,1,1,1.0,0.8,0.0606,0.8539
+C_hybrid_rrf,F059,factual,What is the website link of MAC college?,64,1245;1457;935;876;570,0.7707,23.25,0,1,1,0.5,0.6,0.0469,0.5296
+C_hybrid_rrf,F060,factual,Which district is MAC college in?,328,650;657;547;1026;92,0.8027,20.28,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F061,factual,How many departments are there in MAC?,59,514;274;513;114;220,0.8531,23.26,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,F075,factual,Does MAC have a website?,64,1245;657;650;134;1442,0.8129,17.29,0,1,1,0.5,0.6,0.0469,0.5148
+C_hybrid_rrf,L001,listing,List all departments in Maharaja Agrasen College,59,64;68;965;1072;237,0.6674,18.71,0,0,1,0.2,0.2,0.0169,0.1312
+C_hybrid_rrf,L002,listing,What are all the courses offered at MAC?,59,955;543;63;338;652,0.9227,20.48,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L003,listing,List all undergraduate courses in MAC,59,573;574;955;543;652,1.0804,21.1,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L004,listing,What are the science courses at MAC?,28,955;63;274;529;652,0.8995,22.9,0,1,1,0.5,0.4,0.0714,0.3601
+C_hybrid_rrf,L005,listing,List all arts courses at Maharaja Agrasen College,59,343;342;543;652;541,1.3083,21.69,1,1,1,1.0,0.4,0.0339,0.5531
+C_hybrid_rrf,L006,listing,What commerce courses does MAC offer?,990,344;241;240;114;115,2.1956,20.47,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,L007,listing,List all the departments of MAC college,59,114;514;336;1048;131,0.8376,21.7,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L008,listing,What programmes are available at MAC?,59,274;220;657;216;336,0.8327,21.57,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L009,listing,List all faculty of department of electronics,66,345;244;242;318;38,1.4685,21.68,0,0,1,0.25,0.2,0.0152,0.1461
+C_hybrid_rrf,L010,listing,What are the B.Sc courses at MAC?,28,63;241;40;1341;652,0.8552,22.03,1,1,1,1.0,0.4,0.0714,0.4852
+C_hybrid_rrf,L011,listing,List all B.A. courses at MAC,59,573;574;543;114;241,1.0816,19.63,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L012,listing,What departments does MAC have?,59,274;430;657;64;650,0.8282,17.1,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L013,listing,List all courses available in science stream at MAC,28,274;955;63;657;650,0.8456,24.73,0,1,1,0.3333,0.2,0.0357,0.1696
+C_hybrid_rrf,L015,listing,What are the programmes offered by MAC?,59,955;430;220;547;216,0.8866,22.18,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L017,listing,What courses are offered in arts stream?,59,343;336;114;514;205,1.2579,21.15,1,1,1,1.0,0.2,0.0169,0.3392
+C_hybrid_rrf,L019,listing,What are the undergraduate programmes at MAC?,59,543;652;649;244;336,0.9448,22.4,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L021,listing,What science departments does MAC have?,183,274;64;430;657;68,0.8415,17.77,1,1,1,1.0,0.6,0.0164,0.6844
+C_hybrid_rrf,L023,listing,What are the arts departments at MAC?,59,343;336;220;340;216,1.25,18.65,1,1,1,1.0,0.2,0.0169,0.3392
+C_hybrid_rrf,L025,listing,What are all BA honours courses at MAC?,59,574;573;955;543;67,1.1739,19.71,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L027,listing,Which courses are available at MAC in commerce?,990,241;240;114;115;13,1.3919,19.83,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,L029,listing,What BSc courses does MAC offer?,28,573;574;955;657;661,1.0827,22.8,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L030,listing,What are the departments in MAC college Delhi?,59,68;12;11;1445;955,0.8407,23.27,0,1,1,0.5,0.6,0.0508,0.5296
+C_hybrid_rrf,L031,listing,List all courses in Maharaja Agrasen College,59,652;337;955;526;70,0.7739,22.29,0,0,1,0.2,0.2,0.0169,0.1312
+C_hybrid_rrf,L032,listing,What are the available programmes at MAC?,59,274;220;216;336;657,0.8261,22.37,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L033,listing,List all the courses offered by MAC college,59,955;337;1048;1155;67,0.9058,20.46,0,0,1,0.25,0.2,0.0169,0.1461
+C_hybrid_rrf,L034,listing,What all departments are there in MAC?,59,514;274;114;513;220,0.8531,22.12,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L035,listing,List the science departments at Maharaja Agrasen College,183,543;39;37;65;528,0.8889,24.98,0,1,1,0.5,0.8,0.0219,0.6608
+C_hybrid_rrf,L036,listing,Which are the arts courses in MAC?,59,955;338;67;114;333,0.8701,21.26,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L037,listing,What are all the subjects at MAC college?,59,547;510;92;91;426,0.6531,17.65,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L038,listing,List all programmes in MAC Delhi,59,343;131;547;1211;132,1.2485,17.86,1,1,1,1.0,0.2,0.0169,0.3392
+C_hybrid_rrf,L039,listing,What courses are available at MAC college for science students?,28,955;63;657;652;67,0.8752,22.58,0,1,1,0.5,0.2,0.0357,0.214
+C_hybrid_rrf,L040,listing,List all departments in MAC DU,59,514;513;114;113;227,0.9113,21.56,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L041,listing,What are the courses for arts students at MAC?,59,955;509;510;430;652,0.7991,22.95,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L042,listing,List the commerce departments at MAC,59,115;114;241;240;13,1.3674,21.35,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L043,listing,What are all offered subjects at Maharaja Agrasen College?,59,543;37;955;12;1445,0.8771,23.83,0,0,1,0.25,0.4,0.0339,0.2773
+C_hybrid_rrf,L044,listing,Give me a list of all courses at MAC,59,573;574;543;114;63,1.0771,24.27,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L045,listing,Which departments are available in MAC college?,59,114;514;955;657;220,0.8456,41.52,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L046,listing,What are the B.Com courses at MAC?,990,241;240;955;12;11,0.8667,27.31,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,L047,listing,List all the disciplines available at MAC,59,274;220;1048;657;336,0.8442,31.92,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L048,listing,What are the courses for commerce students at MAC?,990,241;240;11;114;12,1.3959,43.32,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,L049,listing,List all UG courses in MAC,59,573;574;114;955;333,1.0827,81.81,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L050,listing,What streams are available at Maharaja Agrasen College?,73,652;522;524;1445;12,0.7,26.17,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L052,listing,What are all the honours courses at MAC?,59,543;67;63;955;215,0.9046,25.65,0,0,1,0.2,0.2,0.0169,0.1312
+C_hybrid_rrf,L053,listing,List all courses in science stream at MAC college,28,955;274;63;529;1024,0.8438,26.1,0,1,1,0.3333,0.4,0.0714,0.3156
+C_hybrid_rrf,L054,listing,What humanities courses does MAC offer?,178,510;657;661;509;336,0.7971,30.29,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L055,listing,List all departments in science at MAC,183,345;274;64;114;514,1.0185,24.57,1,1,1,1.0,0.6,0.0164,0.7227
+C_hybrid_rrf,L056,listing,What all courses can I study at MAC?,59,543;955;650;661;338,0.9113,25.06,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L057,listing,What are the departments in arts at MAC?,59,514;220;336;340;216,0.8282,26.28,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L058,listing,List all the available courses in MAC college Delhi,59,955;657;650;131;1048,0.8026,26.27,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L059,listing,What are the subjects offered in MAC?,59,955;274;220;340;333,0.9474,23.03,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L060,listing,List all departments and courses in MAC,59,114;514;274;513;227,0.8948,20.39,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L061,listing,Which BSc honours courses are in MAC?,61,955;67;575;63;1341,0.9407,22.76,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L062,listing,What are the courses under arts stream at MAC?,59,336;510;509;337;652,0.943,29.44,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L063,listing,List all BA programmes at MAC college,59,574;573;955;114;1341,1.3335,20.25,0,0,1,0.2,0.2,0.0169,0.1312
+C_hybrid_rrf,L064,listing,What courses are available under science at MAC?,28,955;657;63;652;245,0.825,21.43,0,1,1,0.3333,0.2,0.0357,0.1696
+C_hybrid_rrf,L065,listing,List all the teaching departments in MAC,59,514;274;114;513;205,0.9206,20.34,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L066,listing,What is the list of courses at Maharaja Agrasen College?,59,543;541;652;37;337,0.9674,23.6,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L067,listing,List BSc courses in MAC,28,573;574;955;114;657,1.1113,23.77,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L068,listing,What are all the academic programmes in MAC?,59,220;336;542;955;1048,0.7351,23.69,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L069,listing,List all honours programmes at MAC,59,217;334;131;67;133,0.7923,20.15,1,1,1,1.0,0.2,0.0169,0.3392
+C_hybrid_rrf,L070,listing,Which departments does Maharaja Agrasen College have for arts students?,59,343;342;546;1073;542,1.3273,22.51,1,1,1,1.0,0.4,0.0339,0.5531
+C_hybrid_rrf,L071,listing,What are all the departments in MAC for science?,183,64;274;68;955;220,0.8726,28.03,1,1,1,1.0,0.8,0.0219,0.8688
+C_hybrid_rrf,L072,listing,List all BCom courses at MAC,990,573;574;955;543;241,1.1244,21.72,0,1,1,0.3333,0.6,0.003,0.4469
+C_hybrid_rrf,L073,listing,What are the science subjects at MAC?,183,345;955;274;37;529,0.9889,22.53,1,1,1,1.0,1.0,0.0273,1.0
+C_hybrid_rrf,L074,listing,List all available undergraduate programmes at Maharaja Agrasen College,59,543;541;652;649;528,0.9844,23.4,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L075,listing,What courses does MAC offer for arts students?,59,343;342;336;657;661,1.2596,31.02,1,1,1,1.0,0.4,0.0339,0.5531
+C_hybrid_rrf,L077,listing,What BA honours courses are available at MAC?,59,574;573;955;67;63,1.1739,24.25,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L078,listing,List all the subjects offered at MAC college,59,955;67;426;131;430,0.8923,23.48,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L079,listing,What are the streams in MAC?,73,658;547;542;424;92,0.7429,19.99,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,L080,listing,List all courses in commerce at MAC college,990,241;114;240;115;131,1.3919,22.88,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,E002,entity,Who is Dr. Amit Pundir?,117,318;115;113;500;499,1.7803,19.65,1,1,1,1.0,1.0,0.0427,1.0
+C_hybrid_rrf,E003,entity,Who is Dr. Geetika Jain Saxena?,115,205;318;204;114;113,1.7318,18.26,1,1,1,1.0,1.0,0.0435,1.0
+C_hybrid_rrf,E008,entity,Who is Dr. Amit Pundir at MAC?,117,318;115;113;500;499,1.7344,18.55,1,1,1,1.0,1.0,0.0427,1.0
+C_hybrid_rrf,E010,entity,What is B.Sc.(H) Electronics?,44,318;244;242;1445;1181,1.4969,16.2,0,1,1,0.5,0.6,0.0682,0.5296
+C_hybrid_rrf,E011,entity,What is B.Com.(H)?,142,12;11;660;651;241,1.4263,15.98,1,1,1,1.0,0.6,0.0211,0.6844
+C_hybrid_rrf,E012,entity,What is BBE course?,59,9;8;11;244;40,1.4448,19.33,1,1,1,1.0,0.6,0.0508,0.7227
+C_hybrid_rrf,E014,entity,What is B.Sc.(Physical Science)?,28,344;1445;529;66;528,1.2261,20.8,0,1,1,0.5,0.8,0.1429,0.6608
+C_hybrid_rrf,E015,entity,What is B.Sc.(G) Mathematics?,60,323;321;12;11;242,1.4378,18.96,1,1,1,1.0,0.6,0.05,0.6844
+C_hybrid_rrf,E017,entity,What is B.A.(H) Journalism?,6,343;145;510;509;426,1.6839,15.53,1,1,1,1.0,0.2,0.1667,0.3392
+C_hybrid_rrf,E018,entity,What is B.A.(H) English?,9,513;514;337;332;1445,1.5597,15.23,0,0,1,0.25,0.2,0.1111,0.1461
+C_hybrid_rrf,E019,entity,What is B.A.(H) Hindi?,8,343;678;679;1445;1161,1.6902,21.56,1,1,1,1.0,0.2,0.125,0.3392
+C_hybrid_rrf,E020,entity,What is B.A.(H) Political Science?,87,344;1445;553;142;1178,1.7,19.53,1,1,1,1.0,1.0,0.0575,1.0
+C_hybrid_rrf,E025,entity,What is B.A.(H) Business Economics?,59,217;215;12;11;343,1.5803,20.73,1,1,1,1.0,1.0,0.0847,1.0
+C_hybrid_rrf,E026,entity,Who is Prof. Maneesha at MAC?,20,318;603;598;650;655,1.5344,20.49,1,1,1,1.0,0.6,0.15,0.7227
+C_hybrid_rrf,E028,entity,Who is Mr. Paramjeet Singh at MAC?,130,318;274;205;204;145,0.6881,22.64,1,1,1,1.0,1.0,0.0385,1.0
+C_hybrid_rrf,E037,entity,What is Physical Science course?,28,344;1445;955;38;244,1.2389,20.37,0,1,1,0.5,0.2,0.0357,0.214
+C_hybrid_rrf,E038,entity,Who is Dr. Natasha at MAC?,107,318;657;650;186;514,1.5308,21.63,1,1,1,1.0,0.6,0.028,0.6164
+C_hybrid_rrf,E041,entity,Who is Prof. Praveen Kant Pandey?,41,318;679;678;119;262,1.7918,19.68,1,1,1,1.0,1.0,0.122,1.0
+C_hybrid_rrf,E044,entity,Who is Dr. Chhavi Bhatnagar?,214,318;539;540;204;205,1.7803,16.75,1,1,1,1.0,1.0,0.0234,1.0
+C_hybrid_rrf,E057,entity,What is mac.du.ac.in?,64,650;655;1211;1024;183,1.1919,18.99,1,1,1,1.0,0.4,0.0312,0.5531
+C_hybrid_rrf,C001,course_specific,Does MAC offer B.Sc Electronics?,61,244;242;318;1445;38,1.8992,17.6,1,1,1,1.0,1.0,0.082,1.0
+C_hybrid_rrf,C002,course_specific,Is B.Com.(H) available at MAC?,990,241;115;240;274;657,0.8899,21.0,1,1,1,1.0,0.8,0.004,0.8688
+C_hybrid_rrf,C003,course_specific,Does MAC have B.A. English?,108,513;514;337;1341;1155,1.9894,21.1,1,1,1,1.0,1.0,0.0463,1.0
+C_hybrid_rrf,C004,course_specific,Is B.A. Journalism available at MAC?,58,145;510;426;430;509,1.4337,20.89,1,1,1,1.0,1.0,0.0862,1.0
+C_hybrid_rrf,C005,course_specific,Does MAC offer B.Sc Mathematics?,106,573;574;205;204;323,2.0415,20.31,1,1,1,1.0,1.0,0.0472,1.0
+C_hybrid_rrf,C006,course_specific,Is B.A. Hindi offered at MAC?,93,678;1445;679;1195;1040,1.3938,19.51,1,1,1,1.0,1.0,0.0538,1.0
+C_hybrid_rrf,C007,course_specific,Does MAC have Political Science course?,82,1341;1178;558;142;553,1.6773,17.79,1,1,1,1.0,1.0,0.061,1.0
+C_hybrid_rrf,C008,course_specific,Is B.A. Business Economics available at MAC?,59,343;217;215;1445;12,1.7063,20.65,1,1,1,1.0,1.0,0.0847,1.0
+C_hybrid_rrf,C009,course_specific,Does MAC offer Physical Science?,28,344;43;661;657;529,1.2648,19.5,0,0,1,0.2,0.2,0.0357,0.1312
+C_hybrid_rrf,C010,course_specific,Can I study Electronics at MAC?,61,244;242;318;1182;1181,1.875,21.32,1,1,1,1.0,1.0,0.082,1.0
+C_hybrid_rrf,C011,course_specific,Does MAC have BCom Honours?,990,955;575;567;67;657,0.9292,18.8,1,1,1,1.0,0.6,0.003,0.6548
+C_hybrid_rrf,C012,course_specific,Is English honours available at MAC?,108,334;332;1155;1341;1172,1.4089,18.32,1,1,1,1.0,1.0,0.0463,1.0
+C_hybrid_rrf,C013,course_specific,Can I study journalism at MAC?,58,145;510;426;423;509,1.9404,21.07,1,1,1,1.0,1.0,0.0862,1.0
+C_hybrid_rrf,C014,course_specific,Does MAC offer BSc Honours in Electronics?,61,244;242;318;1445;1181,1.8556,21.52,1,1,1,1.0,1.0,0.082,1.0
+C_hybrid_rrf,C015,course_specific,Is mathematics available at MAC college?,106,204;205;323;321;1048,1.2839,21.92,1,1,1,1.0,1.0,0.0472,1.0
+C_hybrid_rrf,C016,course_specific,Does MAC offer Hindi Honours?,93,678;679;8;9;1195,1.8083,22.3,1,1,1,1.0,1.0,0.0538,1.0
+C_hybrid_rrf,C017,course_specific,Can I study Political Science at MAC?,82,1178;558;550;1341;1177,1.6602,19.14,1,1,1,1.0,1.0,0.061,1.0
+C_hybrid_rrf,C018,course_specific,Is BBE course available at MAC?,59,214;1191;1189;657;650,1.1808,22.15,1,1,1,1.0,0.6,0.0508,0.7227
+C_hybrid_rrf,C019,course_specific,Does MAC have Physical Science BSc?,28,344;955;528;526;657,1.2351,19.99,0,1,1,0.3333,0.4,0.0714,0.3156
+C_hybrid_rrf,C020,course_specific,Can I do B.Com at MAC?,990,651;661;241;240;11,0.9,18.81,1,1,1,1.0,0.8,0.004,0.786
+C_hybrid_rrf,C022,course_specific,What subjects are in B.Sc Physical Science at MAC?,28,529;526;1445;63;66,0.9263,22.98,1,1,1,1.0,1.0,0.1786,1.0
+C_hybrid_rrf,C078,course_specific,Is B.A. Political Science honours available at MAC?,82,1445;1177;553;1341;550,1.26,20.07,1,1,1,1.0,1.0,0.061,1.0
+C_hybrid_rrf,D002,department_specific,Who are the faculty in Electronics department of MAC?,66,244;318;242;42;38,1.4184,20.74,0,1,1,0.5,0.2,0.0152,0.214
+C_hybrid_rrf,D003,department_specific,What courses does Electronics department offer at MAC?,61,318;244;242;38;1182,1.5335,18.93,1,1,1,1.0,1.0,0.082,1.0
+C_hybrid_rrf,D006,department_specific,What does the Commerce department at MAC offer?,990,115;12;11;241;114,1.35,20.38,1,1,1,1.0,1.0,0.0051,1.0
+C_hybrid_rrf,D007,department_specific,What courses are offered by English department at MAC?,108,514;513;337;333;1155,1.5375,21.47,1,1,1,1.0,1.0,0.0463,1.0
+C_hybrid_rrf,D008,department_specific,What does the Hindi department offer at MAC?,93,679;678;1445;847;1166,1.4181,19.64,1,1,1,1.0,1.0,0.0538,1.0
+C_hybrid_rrf,D009,department_specific,What does the Mathematics department offer at MAC?,106,205;204;323;321;215,1.3205,19.52,1,1,1,1.0,1.0,0.0472,1.0
+C_hybrid_rrf,D010,department_specific,What does the Journalism department at MAC offer?,58,145;426;423;510;509,1.4024,24.43,1,1,1,1.0,1.0,0.0862,1.0
+C_hybrid_rrf,D011,department_specific,What course does Political Science department offer?,82,1445;1178;142;553;1177,1.3192,20.85,1,1,1,1.0,1.0,0.061,1.0
+C_hybrid_rrf,D012,department_specific,What does the Business Economics department offer at MAC?,59,215;217;1445;11;12,1.5046,23.02,1,1,1,1.0,1.0,0.0847,1.0
+C_hybrid_rrf,D018,department_specific,What course does Physics department offer at MAC?,28,211;39;37;245;242,1.3527,21.51,0,0,0,0.0,0.0,0.0,0.0
+C_hybrid_rrf,D019,department_specific,What does Chemistry department offer at MAC?,28,532;528;1183;847;1118,1.3371,21.42,0,1,1,0.5,0.6,0.1071,0.5296
+C_hybrid_rrf,D022,department_specific,Does MAC have a Computer Science department?,77,274;63;65;955;245,2.0701,19.62,1,1,1,1.0,1.0,0.0649,1.0
+C_hybrid_rrf,D024,department_specific,Does MAC have a Biology department?,12,344;315;314;100;99,2.2448,16.62,1,1,1,1.0,1.0,0.4167,1.0
+C_hybrid_rrf,D025,department_specific,Does MAC have an Economics department?,79,215;217;254;253;1341,1.9855,23.95,1,1,1,1.0,1.0,0.0633,1.0
+C_hybrid_rrf,D031,department_specific,Does MAC have a Physics department?,40,345;211;42;39;242,1.9389,21.0,1,1,1,1.0,1.0,0.125,1.0
+C_hybrid_rrf,D032,department_specific,Does MAC have a Chemistry department?,38,528;532;1183;847;1118,1.8658,20.44,1,1,1,1.0,1.0,0.1316,1.0
+C_hybrid_rrf,D033,department_specific,Does MAC have a Mathematics department?,106,205;204;323;321;42,2.0597,17.5,1,1,1,1.0,1.0,0.0472,1.0
+C_hybrid_rrf,D034,department_specific,Does MAC have an English department?,108,514;513;337;333;1341,2.0298,21.07,1,1,1,1.0,1.0,0.0463,1.0
+C_hybrid_rrf,D035,department_specific,Does MAC have a Hindi department?,93,679;678;1445;438;847,2.0221,21.4,1,1,1,1.0,1.0,0.0538,1.0
+C_hybrid_rrf,D036,department_specific,Does MAC have a History department?,55,227;56;426;54;1048,2.0048,20.63,1,1,1,1.0,1.0,0.0909,1.0
+C_hybrid_rrf,D037,department_specific,Does MAC have a Journalism department?,58,145;510;509;430;424,1.9867,20.28,1,1,1,1.0,1.0,0.0862,1.0
+C_hybrid_rrf,D038,department_specific,Does MAC have a Political Science department?,82,1178;1341;553;558;142,1.6725,18.94,1,1,1,1.0,1.0,0.061,1.0
+C_hybrid_rrf,D039,department_specific,Does MAC have a Physical Education department?,31,344;520;519;1445;1188,2.1956,20.39,1,1,1,1.0,1.0,0.1613,1.0
+C_hybrid_rrf,D040,department_specific,Does MAC have a Commerce department?,119,115;114;241;240;13,2.0397,19.34,1,1,1,1.0,1.0,0.042,1.0
+C_hybrid_rrf,D046,department_specific,Who teaches Electronics at MAC?,66,318;244;245;1182;1445,1.5757,19.94,1,1,1,1.0,0.6,0.0455,0.6164
+D_hybrid_rerank,F001,factual,What is the address of Maharaja Agrasen College?,66,1257;790;649;652;939,2.5436,882.58,1,1,1,1.0,0.4,0.0303,0.5531
+D_hybrid_rerank,F002,factual,What is the official website of MAC?,64,1343;1456;682;770;690,0.5744,381.44,1,1,1,1.0,0.8,0.0625,0.8688
+D_hybrid_rerank,F003,factual,Which university is MAC affiliated to?,522,1024;803;1211;630;1026,2.2426,321.8,1,1,1,1.0,0.6,0.0057,0.7227
+D_hybrid_rerank,F006,factual,What is the NAAC grade of Maharaja Agrasen College?,8,544;244;541;12;11,3.3283,338.04,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F007,factual,Where is Maharaja Agrasen College located?,66,1447;865;802;1350;11,4.3134,316.3,1,1,1,1.0,0.8,0.0606,0.8688
+D_hybrid_rerank,F008,factual,What does MAC stand for?,645,1194;1026;430;134;631,2.0924,389.08,0,1,1,0.5,0.4,0.0031,0.3601
+D_hybrid_rerank,F009,factual,What is the full name of MAC college?,645,1024;630;1026;430;1211,3.2082,358.09,1,1,1,1.0,0.8,0.0062,0.8539
+D_hybrid_rerank,F010,factual,What is the pin code of Maharaja Agrasen College?,66,734;244;841;544;12,2.1207,376.34,0,1,1,0.3333,0.2,0.0152,0.1696
+D_hybrid_rerank,F014,factual,What is the accreditation status of MAC?,8,1024;1026;1211;183;1247,1.029,296.0,1,1,1,1.0,0.2,0.125,0.3392
+D_hybrid_rerank,F015,factual,Is MAC affiliated to Delhi University?,1383,1192;1061;803;1214;1211,3.2299,404.72,1,1,1,1.0,1.0,0.0036,1.0
+D_hybrid_rerank,F016,factual,What is the location of MAC college?,66,948;803;882;1466;1343,0.982,362.75,1,1,1,1.0,0.8,0.0606,0.8304
+D_hybrid_rerank,F017,factual,Tell me the address of MAC,66,1429;990;1245;1257;746,0.5948,834.96,0,1,1,0.3333,0.4,0.0303,0.3156
+D_hybrid_rerank,F018,factual,What is MAC college website?,64,134;1245;803;1442;745,0.7484,380.99,0,0,1,0.25,0.4,0.0312,0.2773
+D_hybrid_rerank,F020,factual,What university does MAC belong to?,522,1024;1061;1211;488;803,2.8685,375.6,1,1,1,1.0,0.8,0.0077,0.8539
+D_hybrid_rerank,F021,factual,What is Maharaja Agrasen College known for?,8,244;334;12;11;528,4.2262,294.54,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F025,factual,Where exactly is Maharaja Agrasen College situated?,66,520;544;11;244;242,2.3299,286.95,1,1,1,1.0,0.2,0.0152,0.3392
+D_hybrid_rerank,F027,factual,What is MAC full form in college?,645,1024;1026;876;803;182,1.2756,424.89,1,1,1,1.0,1.0,0.0078,1.0
+D_hybrid_rerank,F029,factual,What is the grade of MAC in NAAC?,8,1024;1205;1106;1237;629,2.966,589.15,1,1,1,1.0,0.4,0.25,0.5531
+D_hybrid_rerank,F030,factual,Is Maharaja Agrasen College part of Delhi University?,1443,865;802;12;1447;477,4.3199,311.98,1,1,1,1.0,1.0,0.0035,1.0
+D_hybrid_rerank,F032,factual,Give me the website of MAC,64,134;876;1466;944;1457,0.5744,401.95,0,1,1,0.5,0.6,0.0469,0.5148
+D_hybrid_rerank,F033,factual,What is the postal address of MAC?,66,990;939;1438;842;1059,0.5685,847.31,0,0,1,0.25,0.2,0.0152,0.1461
+D_hybrid_rerank,F034,factual,Tell me about Maharaja Agrasen College,66,475;471;468;315;314,3.2018,402.02,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F035,factual,What is the official website of Maharaja Agrasen College Delhi?,64,1447;1350;1442;851;1423,4.0526,397.75,0,1,1,0.3333,0.2,0.0156,0.1696
+D_hybrid_rerank,F036,factual,What is MAC accreditation?,8,1024;1026;430;661;785,1.9053,312.28,1,1,1,1.0,0.2,0.125,0.3392
+D_hybrid_rerank,F037,factual,What stream does MAC offer?,73,424;428;482;1211;67,0.613,316.55,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F038,factual,Is MAC college in Delhi?,66,1061;803;1211;1245;785,3.7161,361.98,0,1,1,0.5,0.4,0.0303,0.3601
+D_hybrid_rerank,F039,factual,What is the affiliation of MAC?,522,1024;1026;472;1211;183,1.3074,291.16,1,1,1,1.0,0.6,0.0057,0.6548
+D_hybrid_rerank,F040,factual,How many streams does MAC offer?,73,1024;1176;315;314;134,0.7221,285.2,1,1,1,1.0,0.2,0.0137,0.3392
+D_hybrid_rerank,F041,factual,What is MAC DU?,13,1024;656;398;650;1030,1.6485,301.13,1,1,1,1.0,0.2,0.0769,0.3392
+D_hybrid_rerank,F043,factual,Where is MAC college Delhi?,66,803;1245;1442;1430;948,3.4367,369.64,1,1,1,1.0,1.0,0.0758,1.0
+D_hybrid_rerank,F046,factual,Is MAC NAAC accredited?,8,1024;1205;1026;67;1213,3.3066,311.35,1,1,1,1.0,0.6,0.375,0.6844
+D_hybrid_rerank,F047,factual,What is the DU college MAC?,1298,1024;1030;398;11;67,2.1432,445.44,1,1,1,1.0,1.0,0.0039,1.0
+D_hybrid_rerank,F048,factual,Where to find information about MAC college?,64,1245;1061;1030;25;35,0.7646,628.29,0,1,1,0.3333,0.2,0.0156,0.1696
+D_hybrid_rerank,F049,factual,What is the address of MAC Delhi?,66,948;1245;1240;757;1044,0.596,1834.96,1,1,1,1.0,0.4,0.0303,0.5531
+D_hybrid_rerank,F052,factual,Which area is Maharaja Agrasen College in?,66,520;244;548;63;56,2.7821,994.12,1,1,1,1.0,0.2,0.0152,0.3392
+D_hybrid_rerank,F053,factual,What is the accreditation of MAC college?,8,1024;1026;630;424;1211,2.3801,581.53,1,1,1,1.0,0.2,0.125,0.3392
+D_hybrid_rerank,F054,factual,What does Maharaja Agrasen College offer?,73,468;544;12;11;541,4.2358,605.08,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,F055,factual,Which university is MAC a part of?,522,1024;1049;39;327;424,2.1324,604.59,1,1,1,1.0,0.2,0.0019,0.3392
+D_hybrid_rerank,F057,factual,Is MAC affiliated to DU?,1372,433;424;1024;803;1192,0.3293,539.76,1,1,1,1.0,1.0,0.0036,1.0
+D_hybrid_rerank,F058,factual,What is MAC college address Delhi?,66,803;1245;1442;790;841,2.6323,974.17,1,1,1,1.0,1.0,0.0758,1.0
+D_hybrid_rerank,F059,factual,What is the website link of MAC college?,64,1245;751;1016;134;1039,0.6153,618.09,0,1,1,0.3333,0.2,0.0156,0.1696
+D_hybrid_rerank,F060,factual,Which district is MAC college in?,328,1024;1211;630;39;398,1.5933,494.62,0,1,1,0.5,0.2,0.003,0.214
+D_hybrid_rerank,F061,factual,How many departments are there in MAC?,59,315;64;314;214;13,0.6583,460.56,0,0,1,0.25,0.2,0.0169,0.1461
+D_hybrid_rerank,F075,factual,Does MAC have a website?,64,430;751;1430;845;1016,0.5704,1032.69,0,1,1,0.3333,0.6,0.0469,0.4469
+D_hybrid_rerank,L001,listing,List all departments in Maharaja Agrasen College,59,237;70;538;580;582,2.851,625.41,1,1,1,1.0,0.8,0.0678,0.8688
+D_hybrid_rerank,L002,listing,What are all the courses offered at MAC?,59,1048;426;430;1183;486,3.317,425.84,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L003,listing,List all undergraduate courses in MAC,59,1048;134;1120;936;133,1.6445,752.6,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L004,listing,What are the science courses at MAC?,28,1048;426;67;482;1024,3.2414,616.05,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L005,listing,List all arts courses at Maharaja Agrasen College,59,343;342;652;526;1445,4.5155,603.26,1,1,1,1.0,0.6,0.0508,0.6844
+D_hybrid_rerank,L006,listing,What commerce courses does MAC offer?,990,1024;1180;847;133;755,2.8507,611.73,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,L007,listing,List all the departments of MAC college,59,1049;131;132;482;1025,2.2228,546.36,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L008,listing,What programmes are available at MAC?,59,482;64;529;65;131,0.5993,566.0,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L009,listing,List all faculty of department of electronics,66,318;244;242;42;119,2.8925,463.5,1,1,1,1.0,0.4,0.0303,0.4704
+D_hybrid_rerank,L010,listing,What are the B.Sc courses at MAC?,28,426;327;529;66;1048,2.8216,578.64,0,1,1,0.3333,0.4,0.0714,0.3156
+D_hybrid_rerank,L011,listing,List all B.A. courses at MAC,59,1048;529;430;133;1211,1.4696,766.78,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L012,listing,What departments does MAC have?,59,1048;1341;542;1073;12,0.084,403.09,0,1,1,0.5,0.4,0.0339,0.3452
+D_hybrid_rerank,L013,listing,List all courses available in science stream at MAC,28,1048;1024;131;1211;133,1.5294,675.49,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L015,listing,What are the programmes offered by MAC?,59,1024;430;63;424;11,0.6878,417.14,0,0,1,0.2,0.2,0.0169,0.1312
+D_hybrid_rerank,L017,listing,What courses are offered in arts stream?,59,333;332;955;1040;1167,0.7808,539.42,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L019,listing,What are the undergraduate programmes at MAC?,59,1024;430;1183;63;482,1.4454,502.41,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L021,listing,What science departments does MAC have?,183,1048;67;12;1024;63,1.5306,499.88,1,1,1,1.0,0.6,0.0164,0.6844
+D_hybrid_rerank,L023,listing,What are the arts departments at MAC?,59,1024;1049;426;428;64,2.1038,501.15,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L025,listing,What are all BA honours courses at MAC?,59,1048;133;482;430;526,0.4611,775.48,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L027,listing,Which courses are available at MAC in commerce?,990,1024;1180;955;133;755,1.6472,620.26,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,L029,listing,What BSc courses does MAC offer?,28,67;134;522;63;1048,0.1662,842.1,0,0,1,0.25,0.2,0.0357,0.1461
+D_hybrid_rerank,L030,listing,What are the departments in MAC college Delhi?,59,1049;68;12;426;11,2.5423,475.52,0,1,1,0.3333,0.4,0.0339,0.3008
+D_hybrid_rerank,L031,listing,List all courses in Maharaja Agrasen College,59,843;652;22;526;8,4.3523,447.16,0,0,1,0.2,0.2,0.0169,0.1312
+D_hybrid_rerank,L032,listing,What are the available programmes at MAC?,59,520;529;64;1180;1448,0.5816,534.97,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L033,listing,List all the courses offered by MAC college,59,1048;1024;134;133;430,2.8336,420.13,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L034,listing,What all departments are there in MAC?,59,1048;214;547;430;583,0.6503,400.85,0,1,1,0.5,0.4,0.0339,0.3452
+D_hybrid_rerank,L035,listing,List the science departments at Maharaja Agrasen College,183,65;63;528;39;37,4.6762,632.94,1,1,1,1.0,1.0,0.0273,1.0
+D_hybrid_rerank,L036,listing,Which are the arts courses in MAC?,59,1024;1040;482;423;430,2.1557,363.33,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L037,listing,What are all the subjects at MAC college?,59,426;423;1048;1030;482,2.9033,439.97,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L038,listing,List all programmes in MAC Delhi,59,12;803;1442;1211;134,0.9126,367.91,1,1,1,1.0,0.2,0.0169,0.3392
+D_hybrid_rerank,L039,listing,What courses are available at MAC college for science students?,28,1048;67;426;1183;430,2.8379,464.69,0,0,1,0.25,0.2,0.0357,0.1461
+D_hybrid_rerank,L040,listing,List all departments in MAC DU,59,657;340;214;337;1445,0.7224,786.36,0,1,1,0.3333,0.4,0.0339,0.3008
+D_hybrid_rerank,L041,listing,What are the courses for arts students at MAC?,59,1024;430;482;529;524,2.0179,542.72,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L042,listing,List the commerce departments at MAC,59,1024;131;132;13;1127,1.3817,473.58,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L043,listing,What are all offered subjects at Maharaja Agrasen College?,59,1166;37;39;426;12,4.796,415.51,0,0,1,0.2,0.2,0.0169,0.1312
+D_hybrid_rerank,L044,listing,Give me a list of all courses at MAC,59,1048;66;486;133;1211,1.7537,631.54,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L045,listing,Which departments are available in MAC college?,59,428;430;1062;65;321,0.5942,398.98,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L046,listing,What are the B.Com courses at MAC?,990,426;1048;241;13;486,2.5441,494.93,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,L047,listing,List all the disciplines available at MAC,59,1048;1024;133;952;965,1.9092,303.87,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L048,listing,What are the courses for commerce students at MAC?,990,1024;11;12;133;131,2.4038,536.51,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,L049,listing,List all UG courses in MAC,59,1048;1056;482;8;1211,0.3223,753.21,0,0,1,0.25,0.2,0.0169,0.1461
+D_hybrid_rerank,L050,listing,What streams are available at Maharaja Agrasen College?,73,12;11;520;519;37,1.5984,584.18,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L052,listing,What are all the honours courses at MAC?,59,1048;67;1180;134;133,1.0693,403.1,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L053,listing,List all courses in science stream at MAC college,28,1024;1048;66;41;131,2.0772,637.34,0,1,1,0.3333,0.2,0.0357,0.1696
+D_hybrid_rerank,L054,listing,What humanities courses does MAC offer?,178,134;955;43;522;430,0.6835,521.15,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L055,listing,List all departments in science at MAC,183,1048;1024;63;42;131,1.25,431.65,1,1,1,1.0,0.6,0.0164,0.6548
+D_hybrid_rerank,L056,listing,What all courses can I study at MAC?,59,1048;134;63;326;324,2.3341,527.43,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L057,listing,What are the departments in arts at MAC?,59,1024;426;64;1025;14,1.7837,364.89,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L058,listing,List all the available courses in MAC college Delhi,59,1062;1024;1211;803;134,1.2018,377.35,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L059,listing,What are the subjects offered in MAC?,59,426;423;844;37;63,1.9233,308.13,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L060,listing,List all departments and courses in MAC,59,1048;214;64;68;131,0.6724,316.76,0,1,1,0.5,0.2,0.0169,0.214
+D_hybrid_rerank,L061,listing,Which BSc honours courses are in MAC?,61,67;423;529;321;482,0.5259,684.86,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L062,listing,What are the courses under arts stream at MAC?,59,1024;547;426;522;529,1.8431,577.0,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L063,listing,List all BA programmes at MAC college,59,1048;1024;63;965;8,1.4338,921.36,0,0,1,0.2,0.2,0.0169,0.1312
+D_hybrid_rerank,L064,listing,What courses are available under science at MAC?,28,1048;1183;430;526;37,2.5209,597.65,0,1,1,0.5,0.4,0.0714,0.3601
+D_hybrid_rerank,L065,listing,List all the teaching departments in MAC,59,333;340;68;1048;482,0.6956,462.13,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L066,listing,What is the list of courses at Maharaja Agrasen College?,59,37;39;334;215;652,4.5644,432.6,0,0,1,0.25,0.2,0.0169,0.1461
+D_hybrid_rerank,L067,listing,List BSc courses in MAC,28,134;67;63;1048;1024,0.3415,726.52,0,1,1,0.3333,0.2,0.0357,0.1696
+D_hybrid_rerank,L068,listing,What are all the academic programmes in MAC?,59,1048;1024;12;531;945,1.8895,390.71,0,1,1,0.3333,0.2,0.0169,0.1696
+D_hybrid_rerank,L069,listing,List all honours programmes at MAC,59,1048;953;8;1449;1211,0.433,398.57,0,1,1,0.3333,0.2,0.0169,0.1696
+D_hybrid_rerank,L070,listing,Which departments does Maharaja Agrasen College have for arts students?,59,343;342;54;323;321,4.5233,351.07,1,1,1,1.0,0.4,0.0339,0.5531
+D_hybrid_rerank,L071,listing,What are all the departments in MAC for science?,183,1048;64;42;1183;41,0.7672,452.94,1,1,1,1.0,0.8,0.0219,0.8688
+D_hybrid_rerank,L072,listing,List all BCom courses at MAC,990,1048;134;482;529;133,1.287,688.74,1,1,1,1.0,0.6,0.003,0.6399
+D_hybrid_rerank,L073,listing,What are the science subjects at MAC?,183,426;423;11;1024;64,0.8879,430.18,0,0,1,0.2,0.2,0.0055,0.1312
+D_hybrid_rerank,L074,listing,List all available undergraduate programmes at Maharaja Agrasen College,59,652;649;528;526;133,3.0715,359.7,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L075,listing,What courses does MAC offer for arts students?,59,1024;67;542;1025;134,2.0968,408.52,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L077,listing,What BA honours courses are available at MAC?,59,529;11;426;894;482,0.5971,671.25,0,1,1,0.5,0.2,0.0169,0.214
+D_hybrid_rerank,L078,listing,List all the subjects offered at MAC college,59,426;1048;1024;134;430,2.7756,421.16,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,L079,listing,What are the streams in MAC?,73,426;487;11;1024;1026,0.3974,443.65,0,0,1,0.25,0.2,0.0137,0.1461
+D_hybrid_rerank,L080,listing,List all courses in commerce at MAC college,990,1024;131;11;12;241,2.4233,619.71,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,E002,entity,Who is Dr. Amit Pundir?,117,500;499;318;98;214,4.0726,387.83,1,1,1,1.0,1.0,0.0427,1.0
+D_hybrid_rerank,E003,entity,Who is Dr. Geetika Jain Saxena?,115,670;671;318;227;678,4.5337,402.41,1,1,1,1.0,1.0,0.0435,1.0
+D_hybrid_rerank,E008,entity,Who is Dr. Amit Pundir at MAC?,117,500;499;318;589;98,2.8336,372.06,1,1,1,1.0,1.0,0.0427,1.0
+D_hybrid_rerank,E010,entity,What is B.Sc.(H) Electronics?,44,244;242;1181;1461;847,4.9935,684.59,1,1,1,1.0,0.8,0.0909,0.8304
+D_hybrid_rerank,E011,entity,What is B.Com.(H)?,142,13;241;240;12;1229,3.6335,479.72,1,1,1,1.0,0.8,0.0282,0.8688
+D_hybrid_rerank,E012,entity,What is BBE course?,59,214;216;338;218;1191,0.9512,477.14,1,1,1,1.0,0.4,0.0339,0.4704
+D_hybrid_rerank,E014,entity,What is B.Sc.(Physical Science)?,28,529;1183;528;66;327,4.0616,454.54,1,1,1,1.0,0.8,0.1429,0.8688
+D_hybrid_rerank,E015,entity,What is B.Sc.(G) Mathematics?,60,323;321;42;1183;204,3.1643,386.13,1,1,1,1.0,0.8,0.0667,0.8688
+D_hybrid_rerank,E017,entity,What is B.A.(H) Journalism?,6,426;423;1175;1445;1461,5.2231,419.64,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,E018,entity,What is B.A.(H) English?,9,1461;332;334;847;1445,2.0595,373.37,0,1,1,0.5,0.2,0.1111,0.214
+D_hybrid_rerank,E019,entity,What is B.A.(H) Hindi?,8,1195;1445;1189;1461;8,3.4639,837.63,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,E020,entity,What is B.A.(H) Political Science?,87,1087;1177;553;550;1461,3.6518,464.91,1,1,1,1.0,1.0,0.0575,1.0
+D_hybrid_rerank,E025,entity,What is B.A.(H) Business Economics?,59,217;215;1445;803;240,4.8577,460.37,1,1,1,1.0,0.6,0.0508,0.7227
+D_hybrid_rerank,E026,entity,Who is Prof. Maneesha at MAC?,20,488;603;598;318;1176,3.5269,396.27,0,1,1,0.5,0.6,0.15,0.5296
+D_hybrid_rerank,E028,entity,Who is Mr. Paramjeet Singh at MAC?,130,318;1211;183;1058;1186,0.5451,515.12,1,1,1,1.0,0.4,0.0154,0.4704
+D_hybrid_rerank,E037,entity,What is Physical Science course?,28,1183;528;66;526;43,3.9118,423.9,1,1,1,1.0,0.8,0.1429,0.8688
+D_hybrid_rerank,E038,entity,Who is Dr. Natasha at MAC?,107,186;318;803;1024;1188,1.9182,352.69,1,1,1,1.0,0.6,0.028,0.6844
+D_hybrid_rerank,E041,entity,Who is Prof. Praveen Kant Pandey?,41,119;117;318;650;655,3.8485,341.79,1,1,1,1.0,0.6,0.0732,0.7227
+D_hybrid_rerank,E044,entity,Who is Dr. Chhavi Bhatnagar?,214,539;540;591;112;128,4.1405,379.18,1,1,1,1.0,0.6,0.014,0.6992
+D_hybrid_rerank,E057,entity,What is mac.du.ac.in?,64,656;661;1456;1058;1030,3.0326,454.32,1,1,1,1.0,1.0,0.0781,1.0
+D_hybrid_rerank,C001,course_specific,Does MAC offer B.Sc Electronics?,61,1181;244;242;693;691,2.7755,670.45,1,1,1,1.0,1.0,0.082,1.0
+D_hybrid_rerank,C002,course_specific,Is B.Com.(H) available at MAC?,990,1211;430;1048;1024;67,0.6066,501.49,1,1,1,1.0,0.8,0.004,0.786
+D_hybrid_rerank,C003,course_specific,Does MAC have B.A. English?,108,1170;1171;1224;826;830,1.3579,480.0,1,1,1,1.0,1.0,0.0463,1.0
+D_hybrid_rerank,C004,course_specific,Is B.A. Journalism available at MAC?,58,426;423;1175;1461;1040,4.0657,469.3,1,1,1,1.0,1.0,0.0862,1.0
+D_hybrid_rerank,C005,course_specific,Does MAC offer B.Sc Mathematics?,106,1185;323;321;895;894,2.8769,580.55,1,1,1,1.0,1.0,0.0472,1.0
+D_hybrid_rerank,C006,course_specific,Is B.A. Hindi offered at MAC?,93,1445;1166;1161;514;955,0.552,464.73,1,1,1,1.0,0.6,0.0323,0.7227
+D_hybrid_rerank,C007,course_specific,Does MAC have Political Science course?,82,737;736;553;1177;550,1.3938,424.17,1,1,1,1.0,1.0,0.061,1.0
+D_hybrid_rerank,C008,course_specific,Is B.A. Business Economics available at MAC?,59,1168;217;215;1445;1461,1.7457,422.87,1,1,1,1.0,1.0,0.0847,1.0
+D_hybrid_rerank,C009,course_specific,Does MAC offer Physical Science?,28,67;955;520;39;63,0.6265,413.97,0,0,1,0.2,0.2,0.0357,0.1312
+D_hybrid_rerank,C010,course_specific,Can I study Electronics at MAC?,61,117;1159;1139;604;607,1.1304,349.59,1,1,1,1.0,1.0,0.082,1.0
+D_hybrid_rerank,C011,course_specific,Does MAC have BCom Honours?,990,1122;255;1128;424;131,0.6078,812.66,1,1,1,1.0,0.6,0.003,0.6399
+D_hybrid_rerank,C012,course_specific,Is English honours available at MAC?,108,1253;1047;1040;657;650,0.8562,434.29,1,1,1,1.0,0.6,0.0278,0.7227
+D_hybrid_rerank,C013,course_specific,Can I study journalism at MAC?,58,426;423;1040;177;226,4.2437,428.71,1,1,1,1.0,1.0,0.0862,1.0
+D_hybrid_rerank,C014,course_specific,Does MAC offer BSc Honours in Electronics?,61,1181;244;242;1461;89,2.3387,500.78,1,1,1,1.0,1.0,0.082,1.0
+D_hybrid_rerank,C015,course_specific,Is mathematics available at MAC college?,106,1048;837;1283;865;1182,2.1394,340.04,1,1,1,1.0,1.0,0.0472,1.0
+D_hybrid_rerank,C016,course_specific,Does MAC offer Hindi Honours?,93,1253;691;1150;112;102,1.3316,438.39,1,1,1,1.0,1.0,0.0538,1.0
+D_hybrid_rerank,C017,course_specific,Can I study Political Science at MAC?,82,552;550;1177;1221;847,1.0541,385.01,1,1,1,1.0,1.0,0.061,1.0
+D_hybrid_rerank,C018,course_specific,Is BBE course available at MAC?,59,661;1167;40;426;1048,0.6782,422.31,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,C019,course_specific,Does MAC have Physical Science BSc?,28,67;529;63;39;430,0.6244,407.67,0,1,1,0.5,0.4,0.0714,0.3836
+D_hybrid_rerank,C020,course_specific,Can I do B.Com at MAC?,990,13;486;168;430;63,0.4419,405.01,1,1,1,1.0,0.6,0.003,0.6844
+D_hybrid_rerank,C022,course_specific,What subjects are in B.Sc Physical Science at MAC?,28,529;1183;1069;526;66,3.1699,391.17,1,1,1,1.0,1.0,0.1786,1.0
+D_hybrid_rerank,C078,course_specific,Is B.A. Political Science honours available at MAC?,82,553;550;1177;426;1040,2.4683,434.44,1,1,1,1.0,0.8,0.0488,0.8539
+D_hybrid_rerank,D002,department_specific,Who are the faculty in Electronics department of MAC?,66,318;244;42;242;38,1.7275,305.88,1,1,1,1.0,0.2,0.0152,0.3392
+D_hybrid_rerank,D003,department_specific,What courses does Electronics department offer at MAC?,61,244;242;1181;100;119,2.7138,331.2,1,1,1,1.0,1.0,0.082,1.0
+D_hybrid_rerank,D006,department_specific,What does the Commerce department at MAC offer?,990,1024;14;13;1180;847,0.9009,394.34,1,1,1,1.0,1.0,0.0051,1.0
+D_hybrid_rerank,D007,department_specific,What courses are offered by English department at MAC?,108,334;332;1172;955;1171,0.9061,402.34,1,1,1,1.0,0.8,0.037,0.8539
+D_hybrid_rerank,D008,department_specific,What does the Hindi department offer at MAC?,93,11;650;1167;43;1024,0.7476,441.74,0,0,0,0.0,0.0,0.0,0.0
+D_hybrid_rerank,D009,department_specific,What does the Mathematics department offer at MAC?,106,1185;323;321;1048;819,2.7121,340.56,1,1,1,1.0,1.0,0.0472,1.0
+D_hybrid_rerank,D010,department_specific,What does the Journalism department at MAC offer?,58,426;423;1176;1175;847,3.8613,454.74,1,1,1,1.0,1.0,0.0862,1.0
+D_hybrid_rerank,D011,department_specific,What course does Political Science department offer?,82,1177;553;550;1445;142,5.4733,375.17,1,1,1,1.0,1.0,0.061,1.0
+D_hybrid_rerank,D012,department_specific,What does the Business Economics department offer at MAC?,59,1168;215;217;1341;583,1.1348,425.96,1,1,1,1.0,1.0,0.0847,1.0
+D_hybrid_rerank,D018,department_specific,What course does Physics department offer at MAC?,28,39;37;1183;100;274,2.073,439.51,0,1,1,0.3333,0.2,0.0357,0.1696
+D_hybrid_rerank,D019,department_specific,What does Chemistry department offer at MAC?,28,528;526;1069;175;661,0.8778,420.64,1,1,1,1.0,0.6,0.1071,0.7227
+D_hybrid_rerank,D022,department_specific,Does MAC have a Computer Science department?,77,63;65;38;1048;954,1.0351,344.49,1,1,1,1.0,1.0,0.0649,1.0
+D_hybrid_rerank,D024,department_specific,Does MAC have a Biology department?,12,87;86;340;337;255,1.3338,364.79,1,1,1,1.0,0.4,0.1667,0.5531
+D_hybrid_rerank,D025,department_specific,Does MAC have an Economics department?,79,254;11;847;1178;1179,0.0984,486.73,1,1,1,1.0,1.0,0.0633,1.0
+D_hybrid_rerank,D031,department_specific,Does MAC have a Physics department?,40,100;603;179;108;258,1.3389,350.33,1,1,1,1.0,1.0,0.125,1.0
+D_hybrid_rerank,D032,department_specific,Does MAC have a Chemistry department?,38,528;526;584;1069;62,0.1838,353.04,1,1,1,1.0,1.0,0.1316,1.0
+D_hybrid_rerank,D033,department_specific,Does MAC have a Mathematics department?,106,1048;1185;323;321;819,1.6643,349.96,1,1,1,1.0,1.0,0.0472,1.0
+D_hybrid_rerank,D034,department_specific,Does MAC have an English department?,108,1047;1224;1171;826;1222,1.3667,497.43,1,1,1,1.0,1.0,0.0463,1.0
+D_hybrid_rerank,D035,department_specific,Does MAC have a Hindi department?,93,210;233;639;1456;672,1.1429,756.04,1,1,1,1.0,1.0,0.0538,1.0
+D_hybrid_rerank,D036,department_specific,Does MAC have a History department?,55,1049;426;423;502;309,1.4501,334.71,1,1,1,1.0,1.0,0.0909,1.0
+D_hybrid_rerank,D037,department_specific,Does MAC have a Journalism department?,58,426;423;1176;1445;1027,4.5659,360.18,1,1,1,1.0,1.0,0.0862,1.0
+D_hybrid_rerank,D038,department_specific,Does MAC have a Political Science department?,82,1177;553;550;1160;1375,1.8099,357.6,1,1,1,1.0,1.0,0.061,1.0
+D_hybrid_rerank,D039,department_specific,Does MAC have a Physical Education department?,31,520;519;1188;50;163,1.2493,340.12,1,1,1,1.0,1.0,0.1613,1.0
+D_hybrid_rerank,D040,department_specific,Does MAC have a Commerce department?,119,1024;13;131;14;132,2.8029,413.84,1,1,1,1.0,1.0,0.042,1.0
+D_hybrid_rerank,D046,department_specific,Who teaches Electronics at MAC?,66,244;242;318;693;274,1.9693,315.23,0,1,1,0.3333,0.2,0.0152,0.1696

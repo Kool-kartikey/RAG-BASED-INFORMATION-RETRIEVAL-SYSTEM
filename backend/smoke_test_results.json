@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-18T01:10:40",
+    "python": "3.14.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "corpus_chunks": 1728,
+    "index_audit_note": "DISCREPANCY_DETECTED: disk faiss.index=1470 vs meta.json=1728; aligned in-memory for controlled A/B/C/D",
+    "dataset_sha256": "141747083b4dfafc",
+    "qrels_sha256": "a13682cfb3d8e0bf",
+    "meta_sha256": "98e5dc8f75371367",
+    "faiss_sha256": "c85603173c0d8f28",
+    "excluded_no_corpus_evidence": 5,
+    "peak_rss_mb": 838.7,
+    "llm_generation_status": "BLOCKED_OFFLINE (No local LM Studio / Ollama running on 1234/11434)"
+  },
+  "summary": {
+    "A_dense_baseline": {
+      "queries": 5,
+      "hit_at_1": 0.4,
+      "hit_at_3": 0.4,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.4,
+      "precision_at_5": 0.12,
+      "recall_at_5": 0.0106,
+      "ndcg_at_5": 0.1696,
+      "latency_p50_ms": 20.94,
+      "latency_p90_ms": 23.84,
+      "latency_p99_ms": 24.55,
+      "latency_mean_ms": 20.78,
+      "throughput_qps": 48.11
+    },
+    "B_bm25_only": {
+      "queries": 5,
+      "hit_at_1": 0.0,
+      "hit_at_3": 0.2,
+      "hit_at_5": 0.8,
+      "mrr_at_5": 0.2167,
+      "precision_at_5": 0.24,
+      "recall_at_5": 0.0605,
+      "ndcg_at_5": 0.1741,
+      "latency_p50_ms": 9.07,
+      "latency_p90_ms": 11.11,
+      "latency_p99_ms": 11.66,
+      "latency_mean_ms": 9.43,
+      "throughput_qps": 106.0
+    },
+    "C_hybrid_rrf": {
+      "queries": 5,
+      "hit_at_1": 0.2,
+      "hit_at_3": 0.2,
+      "hit_at_5": 0.6,
+      "mrr_at_5": 0.28,
+      "precision_at_5": 0.2,
+      "recall_at_5": 0.0135,
+      "ndcg_at_5": 0.1805,
+      "latency_p50_ms": 23.41,
+      "latency_p90_ms": 27.38,
+      "latency_p99_ms": 28.4,
+      "latency_mean_ms": 24.52,
+      "throughput_qps": 40.78
+    },
+    "D_hybrid_rerank": {
+      "queries": 5,
+      "hit_at_1": 0.4,
+      "hit_at_3": 0.6,
+      "hit_at_5": 0.6,
+      "mrr_at_5": 0.5,
+      "precision_at_5": 0.4,
+      "recall_at_5": 0.0271,
+      "ndcg_at_5": 0.4242,
+      "latency_p50_ms": 397.85,
+      "latency_p90_ms": 709.97,
+      "latency_p99_ms": 854.35,
+      "latency_mean_ms": 484.45,
+      "throughput_qps": 2.06
+    }
+  },
+  "guardrails": {
+    "off_topic_total": 20,
+    "off_topic_rejected": 20,
+    "off_topic_accuracy": 1.0,
+    "not_offered_total": 4,
+    "not_offered_abstained": 4,
+    "not_offered_accuracy": 1.0,
+    "answerable_total": 65,
+    "static_layer_handled": 30,
+    "catalog_layer_handled": 16
+  }
+}

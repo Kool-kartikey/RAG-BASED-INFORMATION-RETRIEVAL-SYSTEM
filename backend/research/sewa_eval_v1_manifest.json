@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "total_queries": 2000,
+  "unique_semantic_families": 214,
+  "corpus_snapshot_sha256": "98e5dc8f75371367",
+  "dataset_sha256": "339b8ceb0b6867b8",
+  "splits": {
+    "dev": 398,
+    "val": 401,
+    "test_locked": 1201
+  },
+  "categories": {
+    "entity": 861,
+    "academic": 163,
+    "temporal": 294,
+    "numerical": 87,
+    "multi_document": 60,
+    "listing": 61,
+    "unanswerable": 72,
+    "off_topic": 43,
+    "ambiguous": 17,
+    "conversational": 15,
+    "hinglish": 137,
+    "hindi": 92,
+    "noisy": 98
+  },
+  "languages": {
+    "en": 1263,
+    "hinglish": 527,
+    "hi": 210
+  },
+  "annotation_status": {
+    "silver_corpus_verified": 1832,
+    "pending_human_review": 168
+  },
+  "provenance": {
+    "corpus_derived_template": 770,
+    "independently_authored_pattern": 72,
+    "corpus_derived_paraphrase": 1158
+  }
+}

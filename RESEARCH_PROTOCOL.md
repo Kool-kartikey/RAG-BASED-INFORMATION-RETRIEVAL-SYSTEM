@@ -53,3 +53,11 @@ For each comparison, average each method's scores within each family and subtrac
 The score check uses a two-sided Wilcoxon signed-rank test on nonzero paired differences. It reports the paired effect size as mean difference divided by its sample standard deviation. The five contrasts are B−A, C−A, D−A, E−A and E−D. Apply Holm's correction across those five within each metric. The original statistical export covered MRR@5. The nDCG@5 analysis was added when reviewing the scores.
 
 The listing, language and other subgroup comparisons are descriptive. No equivalence margin was specified for E and D. Small observed differences cannot establish that the two methods are equivalent.
+
+## Complementary local CPU and end-to-end protocols
+
+Alongside the 2,000-query Colab T4 retrieval study above, local consumer-laptop evaluations (`12th Gen Intel Core i5-1235U`, `8 GB RAM`, CPU-only, Windows 11) run separately so hardware timings are never mixed:
+
+- **Controlled CPU retrieval ablation (`backend/run_controlled_benchmark.py`):** Evaluates configurations A (dense FAISS), B (`BM25Okapi`), C (RRF `k = 60`), and D (hybrid + `ms-marco-MiniLM-L-6-v2` top-15 rerank) on independent chunk-level qrels over the 1,728-chunk corpus (`n = 60` from the 100-query set; `n = 181` from the 500-query set), isolating retrieval from generation and recording deterministic guardrail latency (`is_mac_related`, `is_not_offered_query`).
+- **Live end-to-end generation (`backend/run_generation_benchmark.py`):** Evaluates `llama-3.2-3b-instruct` (`Q4_K_M`) via local LM Studio with SSE streaming on `eval_dataset_100.json` (`n = 100`), measuring route breakdown, answer accuracy, refusal/abstention, keyword F1, ROUGE-L, context groundedness, TTFT, total latency percentiles, and peak RSS.
+- **Supporting governance records:** [ANNOTATION_GUIDELINES.md](ANNOTATION_GUIDELINES.md) defines the 0/1/2 human adjudication rubric and Cohen's κ target ($\ge 0.75$); [DATASET_CARD.md](DATASET_CARD.md) documents `sewa_eval_v1_2000.jsonl` split isolation and provenance; [REPRODUCIBILITY.md](REPRODUCIBILITY.md) records hardware boundaries, commands, and SHA-256 prefixes.

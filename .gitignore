@@ -41,3 +41,21 @@ desktop.ini
 # MongoDB
 data/db/
 dumps/
+
+# Local bundles, staging, and index backups
+*.zip
+colab_staging/
+backend/data/backups/
+
+# Resumable benchmark checkpoints
+*_checkpoint.json
+*_ckpt.jsonl
+
+# Raw query/excerpt artifacts containing personal contact details (DPDP hygiene)
+backend/research/sewa_eval_v1_2000.jsonl
+backend/eval_qrels_100.json
+backend/eval_qrels_500.json
+backend/gen_100_results.json
+backend/gen_100_per_query.csv
+backend/gen_smoke_results.json
+backend/gen_smoke_per_query.csv

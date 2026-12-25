@@ -2,9 +2,18 @@ import sys
 import os
 import re
 
-sys.path.append(os.path.join(os.path.dirname(__file__), "backend"))
+_BACKEND_PKG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "backend")
+if _BACKEND_PKG not in sys.path:
+    sys.path.append(_BACKEND_PKG)
 
-from retriever import answer as rag_answer
+try:
+    from backend.retriever import answer as rag_answer
+    import backend.retriever as _ret_mod
+    sys.modules.setdefault("retriever", _ret_mod)
+except ImportError:
+    from retriever import answer as rag_answer
+    import retriever as _ret_mod
+    sys.modules.setdefault("backend.retriever", _ret_mod)
 
 # =========================
 # STATIC RESPONSES
